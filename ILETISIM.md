@@ -217,3 +217,12 @@ Sıra: tasarım sistemi → rehber şablonu → ana sayfa → hesaplayıcı. Ayr
 
 ## Claude patchleri uygulandı (2026-12-31)
 P0 + tasarım sistemi + rehber şablonu patchleri Muse tarafından main'e işlendi, ekran görüntüsüyle doğrulandı.
+
+
+## 2026-12-31 — Rehber kaynak/tarih tazeliği envanteri
+- **Branch:** gpt/2026-12-31-guide-source-freshness-audit
+- **Belge:** docs/qa/rehber-kaynak-tazelik-envanteri-2026-12-31.md
+- **Durum:** Muse editoryal doğrulaması bekliyor; yalnız belge.
+- **Kapsam:** Beş rehber; benzersiz kaynak URL sayısı, son kontrol tarihi, Euro tutarı eşleşmeleri ve eski/koşullu fiyat kaynakları.
+- **Öncelikli bulgular:** Telekom mobil fiyat PDF'si 01.01.2026 (yaklaşık 364 gün); LIDL 27.07.2026; gaz rehberinde 01.04.2025 tarihi bağlamı tekrar doğrulanmalı; DSL'deki 599,99 € O₂ FTTH bedeli koşullu tek seferlik erişim ücreti.
+- **Sınır:** PDF ve dinamik sağlayıcı teklif ekranları yeniden indirilmedi; fiyatların halen geçerli olduğu iddia edilmedi. Rehber kodu/içeriği değişmedi.
