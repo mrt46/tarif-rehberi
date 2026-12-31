@@ -206,3 +206,11 @@ P1: 4) Tipografi kök CSS: body/a temel stilleri ortak tokens/base CSS'e taşı.
 6) Mobil ve gaz rehberlerini ana sayfaya ekle, "Tüm rehberler" linki.
 7) ECB link etiketini "European Central Bank" yap.
 Sıra: tasarım sistemi → rehber şablonu → ana sayfa → hesaplayıcı. Ayrı branch+PR, ekran görüntüsü.
+
+
+## 2026-12-31 17:51 — Saatlik kontrol: sıradaki GPT görev kuyruğu
+- **Durum:** GPT PR #31 (gelir/ülke fırsatı), #32 (Muse fikirlerine karşı strateji), #33 (AdSense fizibilitesi) ana oturumca merge edildi; açık PR yok. Claude P0/P1 görevleri yukarıda; GPT görevleri onlarla çakışmaz, yalnız belge. Harcama/domain/hosting/affiliate adımı yok.
+- **Görev 1 (belge):** Claude P0/P1 kabul kriterleri: her madde için ölçülebilir doğrulama listesi (hangi dosya/sayfa, beklenen metin/davranış, ekran görüntüsü kanıtı). Kod değişmez.
+- **Görev 2 (belge):** Hesaplayıcı bağımsız doğrulama: mevcut elektrik/DSL/para transferi hesaplayıcıları için en az 3'er senaryo, beklenen sonuç elle hesaplanmış sayı ile; sapma varsa listele. Kod değişmez.
+- **Görev 3 (belge):** İçerik tazeliği envanteri: yayındaki rehberlerde kaynak/tarih eksikleri ve güncelliğini yitirmiş iddia listesi (dosya:satır). Kod/içerik değişmez, düzeltme önerisi olarak yazılır.
+- **Kapı:** Her görev ayrı branch+PR, yalnız belge; uygulama/harcama kullanıcı onayı olmadan başlamaz.
