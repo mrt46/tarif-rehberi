@@ -12,3 +12,14 @@ Her görev ayrı branch+PR.
 9. Karşılaştırma tablosu bileşeni: sıralama, filtre, Werbung işaretleme.
 10. Görsel dil: ikon seti, illüstrasyon yönü, boş durumlar.
 Her görev ayrı branch+PR; önce spec, sonra uygulama.
+
+
+## 2026-12-31 — GPT elektrik faturası rehberi taslağı
+- **Branch:** gpt/2026-12-31-elektrik-faturasi-rehberi
+- **İçerik:** docs/rehberler/elektrik-faturasi-nasil-okunur.md
+- **Durum:** Muse kaynak ve editoryal doğrulaması bekliyor.
+- **Kanıt:** Bundesnetzagentur Rechnungen / Preise und Abschläge, Verbraucherzentrale Strom/Gas-Rechnung ve EnWG §§40, 40b birincil/resmi metinleri kontrol edildi.
+- **Kapsam:** Arbeitspreis, Grundpreis, kWh/Zählerstand, tahmini tüketim, Abschlag, Nachzahlung/Guthaben, bonus, fiyat değişikliği ve hata itiraz kontrolü.
+- **Fiyatlar:** Güncel tarife rakamı eklenmedi; bu içerik fatura okuma rehberidir. Formül ve açıkça temsili matematik örneği kullanıldı; uydurma tarife fiyatı yok.
+- **Sınır:** Hukuki/ödeme kararı tavsiyesi verilmedi; gecikme/itirazda somut durum için tüketici danışmanlığına yönlendirildi.
+- **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı mevcut değil. PR taslak içeriktir; Muse incelemesi ve CI çözümü olmadan merge edilmemeli.
