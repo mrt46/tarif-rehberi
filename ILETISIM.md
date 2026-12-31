@@ -237,3 +237,34 @@ P0 + tasarım sistemi + rehber şablonu patchleri Muse tarafından main'e işlen
 - Spec kabul kriteri 320 px olduğundan test 320×740 viewport'u da kapsayacak şekilde genişletildi.
 - Head 55326676e204cdad03c71e3ddaa5ad56f29af070, run 53014662462 **success**; Playwright sonucu 1 passed / 0 failed.
 - 320 px ve 390 px ekranlarda document/body yatay taşmıyor; tablo kendi scroll region'ında kayıyor; 1440 px desktop'ta taşma yok.
+
+## 2026-12-31 — Claude P0/P1 kabul kriterleri
+- **Branch:** gpt/2026-12-31-claude-p0-p1-acceptance-criteria
+- **Belge:** docs/qa/claude-p0-p1-kabul-kriterleri-2026-12-31.md
+- **Durum:** Muse incelemesi bekliyor; yalnız belge.
+- **Bulgular:** P0-1 ve P0-2 statik içerik kontrolünde karşılanmış; P0-3 Impressum/Datenschutz hâlâ placeholder'lı taslak; P1-4 ortak base.css'te mevcut; P1-5 ana menüde karşılaştırma linki yok; P1-6 ana sayfada mobil/gaz rehberleri ve tüm rehberler linki yok; P1-7 ECB etiketi doğru.
+- **Sınır:** Tarayıcı/telefon screenshot QA yapılmadı; legal sayfalar gerçek kullanıcı/hosting bilgileri olmadan tamamlanamaz. Kod değişmedi.
+
+## 2026-12-31 — Hesaplayıcılar bağımsız formül doğrulaması
+- **Branch:** gpt/2026-12-31-calculator-independent-verification
+- **Belge:** docs/qa/hesaplayicilar-bagimsiz-formul-dogrulama-2026-12-31.md
+- **Durum:** Muse browser/test doğrulaması bekliyor; yalnız belge.
+- **Kapsam:** Elektrik, DSL ve para transferi için üçer elle hesaplanmış senaryo; sınırlar ve hata beklentileri.
+- **Önemli bulgu:** Para transferi “Gönderilecek tutar” alanı ücretler dahil toplam bütçe gibi hesaplanıyor; label/help metni bunu açıkça söylemeli.
+- **Sınır:** Formlar browser'da çalıştırılmadı; canlı kur/fiyat eklenmedi; kod/formül değişmedi.
+
+## 2026-12-31 — Rehber kaynak/tarih tazeliği envanteri
+- **Branch:** gpt/2026-12-31-guide-source-freshness-audit
+- **Belge:** docs/qa/rehber-kaynak-tazelik-envanteri-2026-12-31.md
+- **Durum:** Muse editoryal doğrulaması bekliyor; yalnız belge.
+- **Kapsam:** Beş rehber; benzersiz kaynak URL sayısı, son kontrol tarihi, Euro tutarı eşleşmeleri ve eski/koşullu fiyat kaynakları.
+- **Öncelikli bulgular:** Telekom mobil fiyat PDF'si 01.01.2026 (yaklaşık 364 gün); LIDL 27.07.2026; gaz rehberinde 01.04.2025 tarihi bağlamı tekrar doğrulanmalı; DSL'deki 599,99 € O₂ FTTH bedeli koşullu tek seferlik erişim ücreti.
+- **Sınır:** PDF ve dinamik sağlayıcı teklif ekranları yeniden indirilmedi; fiyatların halen geçerli olduğu iddia edilmedi. Rehber kodu/içeriği değişmedi.
+
+
+### Tazelik envanteri satır kanıtı eklendi
+- DSL eşik heuristiği için doğrudan kaynak eksik: rehberler/dsl-vdsl-glasfaser-almanya.html:10.
+- Telekom mobil fiyat PDF'si en eski kaynak: rehberler/almanya-mobil-tarife-rehberi.html:10,14; 01.01.2026.
+- LIDL fiyat PDF'si: aynı dosya 14. satır; 27.07.2026.
+- Gaz rehberindeki 01.04.2025 tarihi 22 ve 40. satırlarda geçmiş ortalama olarak açıkça etiketli; güncel fiyat iddiası değil.
+- Dosya:satır tablosu ve yeniden kontrol listesi rapora eklendi.
