@@ -92,7 +92,7 @@ Aşağıdaki girdiler **tahmin/senaryo varsayımıdır**, sektör garantisi veya
 | Satıcıda satın alma dönüşümü | %1 | %2 | %3 |
 | Ortalama sepet | 80 € | 100 € | 150 € |
 | Örnek komisyon | %3 | %6 | %6 |
-| Hesaplanan aylık CPS | 0,72 € | 30 € | 3.240 € |
+| Hesaplanan aylık CPS | 0,72 € | 30 € | 324 € |
 
 İyi performans senaryosu bütün olumlu varsayımların aynı anda gerçekleşmesini gerektirir; bütçe planında baz senaryodan daha iyimser kabul edilmemeli. İade, uygun olmayan sipariş ve atıf kuralları net geliri azaltabilir.
 
