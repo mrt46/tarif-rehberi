@@ -99,3 +99,25 @@ Main dalındaki beş rehber HTML'i statik olarak incelendi. Kaynak sayısı, say
 - Bu envanter URL ve metin varlığına dayalı statik kontroldür; her PDF'nin veya dinamik sağlayıcı teklif ekranının içeriği bu turda yeniden indirilip doğrulanmadı.
 - Fiyatların 31.12.2026'da hâlâ geçerli olduğu iddia edilmez; kaynak tarihleri envanterlenmiştir.
 - Rehber kodu/içeriği değiştirilmedi, yeni fiyat eklenmedi.
+
+
+## Dosya:satır izleme listesi (main snapshot 31.12.2026)
+
+| Dosya:satır | İddia / kaynak | Durum ve takip |
+|---|---|---|
+| rehberler/dsl-vdsl-glasfaser-almanya.html:10 | 16–50, 50–100, 100–250, 250+ Mbit/s kullanım eşikleri | Kaynakça genel Bundesnetzagentur hız sayfasını içeriyor; bu tam eşik aralıkları için doğrudan kaynak/ölçüm yok. Editoryal heuristik olduğu açıkça etiketlenmeli veya güvenilir kaynağa bağlanmalı. |
+| rehberler/dsl-vdsl-glasfaser-almanya.html:14,16,18–19 | Telekom/1&1/O₂ aylık fiyatlar, kurulum ve 599,99 € koşullu FTTH bedeli; liste tarihleri | Resmi fiyat PDF'leri kaynak listesinde ve satır tarihleri tabloda var. 599,99 € koşullu tek seferlik bedel; kaynak PDF tekrar açılmalı. |
+| rehberler/elektrik-faturasi-nasil-okunur.html:21,23,44–45 | Arbeitspreis/Grundpreis birimleri ve yıllık maliyet formülü; kaynak kontrol tarihi | Tarife fiyatı yok. Resmi Bundesnetzagentur/Verbraucherzentrale/EnWG kaynakları listelenmiş; iddia tarihli kaynak kontrolüne sahip. |
+| rehberler/almanya-gaz-faturasi-rehberi.html:22,39–40 | Geçmiş ortalama gaz fiyatı uyarısı, kontrol tarihi ve kaynak listesi | 01.04.2025 tarihi kaynak satırında açıkça geçmiş ortalama olarak etiketlenmiş; 31.12.2026 güncel tüketici teklifi olmadığı aynı sayfada belirtiliyor. Eski fiyatı güncel fiyat gibi sunan iddia yok; bu ayrım korunmalı. |
+| rehberler/almanya-mobil-tarife-rehberi.html:10,13–15 | Telekom/ALDI/LIDL fiyat ve yıllıklaştırılmış paket ücretleri | Tablo, kaynak listesi ve kontrol tarihi mevcut. Telekom PDF tarihi 01.01.2026 (364 gün); önce yeniden kontrol edilecek fiyat kaynağı. LIDL PDF 27.07.2026 (157 gün). 4 haftalık ücret 13 yenileme ile yıllıklaştırılıyor; açıklama korunmalı. |
+| rehberler/almanyadan-turkiyeye-para-gonderme.html:4,10,22–23,34 | 0 € ve 500 € örnekleri; dinamik teklif sayfaları ve ECB referans kuru ayrımı | 0 €/500 € tutarları örnek açıklama; sağlayıcı teklifi değil. Kaynak kontrol tarihi ve dinamik teklif uyarısı var. ECB referans kurunun işlem kuru olmadığı belirtiliyor. |
+
+### Kaynaksız veya yeniden kontrol gerektiren iddia listesi
+
+1. **rehberler/dsl-vdsl-glasfaser-almanya.html:10** — hız kullanım eşikleri için doğrudan kaynak yok; “ilk eleme rehberi”/editoryal heuristik etiketi korunmalı veya kaynak eklenmeli.
+2. **rehberler/dsl-vdsl-glasfaser-almanya.html:14,16,18** — fiyat listeleri tarihli, fakat dinamik/sonraki PDF sürümü değişebilir; yeni fiyat yayımlanmadan önce resmi PDF tekrar açılmalı.
+3. **rehberler/almanya-mobil-tarife-rehberi.html:10,14** — Telekom 01.01.2026 fiyat PDF'si en eski kaynak; güncel PDF bulunup fiyatlar yeniden doğrulanmalı. Doğrulanamazsa fiyat satırları geçici olarak kaldırılmalı.
+4. **rehberler/almanya-mobil-tarife-rehberi.html:10,14** — LIDL 27.07.2026 PDF'si de güncel sürüm kontrolü gerektirir; 4 haftalık 13 yenileme varsayımı açık kalmalı.
+5. **rehberler/almanya-gaz-faturasi-rehberi.html:22,40** — 01.04.2025 tarihli ortalama geçmiş referans olarak açıkça işaretli; yeni güncel fiyat iddiası eklenmedikçe eski tarihli veri hatası sayılmaz.
+
+Elektrik, gaz ve transfer rehberlerinde statik Euro fiyat teklifi bulunmadı; bu nedenle kaynaksız güncel fiyat iddiası tespit edilmedi. Sayfalarda kaynak kontrol tarihi mevcut. Bu, kaynakların 31.12.2026 tarihinde canlı olarak yeniden doğrulandığı anlamına gelmez.
