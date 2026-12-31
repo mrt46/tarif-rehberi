@@ -31,6 +31,8 @@ Birçok prepaid paketi 28 günde yenilenir. Bu, ayda bir ödeme değildir: yıld
 | LIDL Connect SMART S | 25 GB | 8,99 € | 4 hafta | 116,87 € |
 | LIDL Connect SMART M | 50 GB | 13,99 € | 4 hafta | 181,87 € |
 
+**Önemli ürün farkı:** ALDI TALK satırı bir Daten-Paket'tir; bu satırda ayrıca ses/SMS paketi bulunduğu varsayılmamalıdır. Diğer satırlar ilgili sağlayıcının mobil paket/SMART tarifesidir. Bu yüzden satırlar doğrudan eşdeğer teklif değildir.
+
 **Yıllıklaştırma formülü:** 4 haftalık ücret × 13. Tek seferlik SIM/Starter-Set bedeli, promosyon kredisi ve numara taşıma bonusu bu tabloda yıllık ücrete dahil değildir. Bu nedenle tablo “en ucuz tarife” sıralaması değildir; farklı veri hacmi ve şebekeler aynı ürün değildir.
 
 ### Kaynaklar (31.12.2026 kontrolü)
