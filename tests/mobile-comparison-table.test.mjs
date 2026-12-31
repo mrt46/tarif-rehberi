@@ -52,6 +52,26 @@ test("comparison table scrolls inside its own region on narrow and desktop viewp
   await page.locator("tariff-comparison").evaluate(async element => {
     await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
   });
+  await page.setViewportSize({ width: 320, height: 740 });
+  const narrow = await page.locator("tariff-comparison").evaluate(element => {
+    const wrap = element.shadowRoot.querySelector(".table-wrap");
+    const table = wrap.querySelector("table");
+    wrap.scrollLeft = 160;
+    return {
+      viewport: window.innerWidth,
+      documentWidth: document.documentElement.scrollWidth,
+      bodyWidth: document.body.scrollWidth,
+      wrapWidth: wrap.clientWidth,
+      tableWidth: table.scrollWidth,
+      scrollLeft: wrap.scrollLeft
+    };
+  });
+  assert.equal(narrow.documentWidth <= narrow.viewport, true, "320px document must not overflow horizontally");
+  assert.equal(narrow.bodyWidth <= narrow.viewport, true, "320px body must not overflow horizontally");
+  assert.equal(narrow.tableWidth > narrow.wrapWidth, true, "320px table must remain wider than its scroll region");
+  assert.equal(narrow.scrollLeft > 0, true, "320px table must scroll inside its own region");
+
+  await page.setViewportSize({ width: 390, height: 844 });
   const mobile = await page.locator("tariff-comparison").evaluate(element => {
     const wrap = element.shadowRoot.querySelector(".table-wrap");
     const table = wrap.querySelector("table");
