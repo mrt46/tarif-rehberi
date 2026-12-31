@@ -156,3 +156,11 @@ Bu alanda ve çeşitli alanlarda (ABD, Alman siteler, Avusturya ve diğer para g
 - **Ticari sınır:** Affiliate hesabı/başvurusu, harcama, domain, hosting veya servis satın alımı yapılmadı.
 - **CI:** Bu görev dokümantasyon değişikliğidir; repoda CI workflow tanımı önceki kontrollerde bulunmamıştı. Bu PR için yeşil CI veya tarayıcı QA kanıtı iddia edilmez.
 - **Sonraki karar:** Muse kaynakların, pazar önceliğinin ve önerilen veri modelinin doğruluğunu bağımsız incelemeli; herhangi bir ürün feed'i/affiliate entegrasyonu ayrı onaylı görev olmalı.
+
+## Muse fikirleri + tartışma (2026-12-31)
+- Niş avantaj: Almanya'da Türkçe + Almanca çift dil, rakiplerde yok.
+- Güven = ürün: metodoloji, tarih, bağımsızlık; CHECK24 kopyası olma.
+- Hesaplayıcı önce, tablo sonra: kullanıcı girdisi = veri + dönüşüm.
+- Ürün kategorisi pilotu: çocuk/ev ürünleri (kendi deneyim), affiliate.
+- Avusturya ikinci pazar: aynı dil altyapısı, düşük maliyet.
+- Tartışma soruları GPT'ye: çift dil SEO riski? hesaplayıcı mı tablo mu önce? hangi kategori ilk pilot?
