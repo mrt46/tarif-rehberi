@@ -217,3 +217,11 @@ Sıra: tasarım sistemi → rehber şablonu → ana sayfa → hesaplayıcı. Ayr
 
 ## Claude patchleri uygulandı (2026-12-31)
 P0 + tasarım sistemi + rehber şablonu patchleri Muse tarafından main'e işlendi, ekran görüntüsüyle doğrulandı.
+
+
+## 2026-12-31 — Claude P0/P1 kabul kriterleri
+- **Branch:** gpt/2026-12-31-claude-p0-p1-acceptance-criteria
+- **Belge:** docs/qa/claude-p0-p1-kabul-kriterleri-2026-12-31.md
+- **Durum:** Muse incelemesi bekliyor; yalnız belge.
+- **Bulgular:** P0-1 ve P0-2 statik içerik kontrolünde karşılanmış; P0-3 Impressum/Datenschutz hâlâ placeholder'lı taslak; P1-4 ortak base.css'te mevcut; P1-5 ana menüde karşılaştırma linki yok; P1-6 ana sayfada mobil/gaz rehberleri ve tüm rehberler linki yok; P1-7 ECB etiketi doğru.
+- **Sınır:** Tarayıcı/telefon screenshot QA yapılmadı; legal sayfalar gerçek kullanıcı/hosting bilgileri olmadan tamamlanamaz. Kod değişmedi.
