@@ -231,3 +231,9 @@ P0 + tasarım sistemi + rehber şablonu patchleri Muse tarafından main'e işlen
 - İlk run 53013845677, Playwright 1.57'nin ubuntu-26.04 runner'ını desteklememesi nedeniyle browser indirme aşamasında başarısız oldu; test adımı çalışmadı.
 - Workflow ubuntu-24.04'e sabitlendi.
 - Son run 53014191447: **success**. Chromium kurulumu başarılı; mobile-table test 1/1 geçti (390×844 mobilde sayfa yatay taşmıyor, tablo kendi region'ında scroll oluyor; 1440×1000 masaüstünde yatay taşma yok).
+
+
+### 320 px dar ekran regresyonu
+- Spec kabul kriteri 320 px olduğundan test 320×740 viewport'u da kapsayacak şekilde genişletildi.
+- Head 55326676e204cdad03c71e3ddaa5ad56f29af070, run 53014662462 **success**; Playwright sonucu 1 passed / 0 failed.
+- 320 px ve 390 px ekranlarda document/body yatay taşmıyor; tablo kendi scroll region'ında kayıyor; 1440 px desktop'ta taşma yok.
