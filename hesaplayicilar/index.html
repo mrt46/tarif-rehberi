@@ -93,10 +93,10 @@
 
     <section class="tool" aria-labelledby="transfer-title">
       <h2 id="transfer-title">3. Para transferi maliyeti</h2>
-      <p>Aynı EUR tutarı için sağlayıcı tekliflerini girin. Ücret ve kurdan sonra alıcıya geçecek TRY miktarına göre sıralayın.</p>
+      <p>Aynı toplam EUR bütçesi için sağlayıcı tekliflerini girin. Ücretleri bütçeden düşüp kur uyguladıktan sonra alıcıya geçecek TRY miktarına göre sıralayın.</p>
       <form id="transfer-form" novalidate>
         <div class="fields">
-          <div><label for="send-amount">Gönderilecek tutar (EUR)</label><input id="send-amount" type="number" min="0.01" step="any" required inputmode="decimal"></div>
+          <div><label for="send-amount">Toplam bütçeniz (transfer + ücretler, EUR)</label><input id="send-amount" type="number" min="0.01" step="any" required inputmode="decimal"></div>
           <div><label for="reference-rate">Referans kur (TRY / EUR), isteğe bağlı</label><input id="reference-rate" type="number" min="0" step="any" inputmode="decimal"><span class="hint">Örn. resmi referans kuru; kaynağı ve tarihini ayrıca not edin.</span></div>
         </div>
         <div class="provider-grid">
@@ -269,7 +269,7 @@
         const table = document.createElement("table");
         const thead = document.createElement("thead");
         const headRow = document.createElement("tr");
-        for (const label of ["Sıra","Sağlayıcı","Toplam ücret","Teklif kuru","Alıcıya geçen"]) {
+        for (const label of ["Sıra","Sağlayıcı","Toplam ücret","Teklif kuru","Alıcıya geçen",...(reference !== null ? ["Referans kurdan fark"] : [])]) {
           const th = document.createElement("th"); th.textContent = label; headRow.append(th);
         }
         thead.append(headRow);
@@ -277,6 +277,7 @@
         offers.forEach((offer,index) => {
           const row = document.createElement("tr");
           const values = [String(index+1),offer.name,euro(offer.totalFees),number(offer.rate,5) + " TRY/EUR",number(offer.recipient,2) + " TRY"];
+          if (reference !== null) values.push(number(amount * reference - offer.recipient,2) + " TRY");
           values.forEach(value => { const td=document.createElement("td"); td.textContent=value; row.append(td); });
           tbody.append(row);
         });
@@ -286,7 +287,7 @@
         if (reference !== null) {
           const ref = document.createElement("p");
           ref.className = "hint";
-          ref.textContent = "Referans tutar: " + number(amount * reference,2) + " TRY (gönderim tutarı × girilen referans kur). Bu tutar sağlayıcı teklifi değildir.";
+          ref.textContent = "Referans tutar: " + number(amount * reference,2) + " TRY (toplam bütçe × girilen referans kur). Tablodaki fark, referans tutardan daha az ulaşan tutarı gösterir; bu kur canlı teklif değildir.";
           out.append(ref);
         }
       } catch (error) { showResult(out, error.message, true); }
