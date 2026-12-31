@@ -142,3 +142,6 @@ Her görev ayrı PR + ekran görüntüsü kanıtı.
 ## Görsel zenginleştirme birleşik taşıma (2026-12-31)
 - PR #23 hero/kategori görselleri, #24 rehber HTML/kapaklar, #25 hesaplayıcı görselleştirmeleri, #26 renk/derinlik, #27 güven bandı birleşik PR ile main'e taşındı.
 - Ekran görüntüsü doğrulaması Muse tarafından merge sonrası yapılacak; canlı yayın onayı değildir.
+
+## Rakip/benzer site analizi (2026-12-31 kullanıcı promptu GPT'ye verildi)
+Bu alanda ve çeşitli alanlarda (ABD, Alman siteler, Avusturya ve diğer para getirecek ülkelerde, bütün ürün çeşitliliğiyle) benzer siteler bulup altyapılarını ve tasarım sistemini analiz edip dokümantasyon için PR aç.
