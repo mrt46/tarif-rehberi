@@ -117,3 +117,8 @@ Her görev ayrı branch+PR; önce spec, sonra uygulama.
 - PR #2, #3, #4, #5, #6, #8, #9, #13 ve #14 içerikleri, ortak ILETISIM.md çakışması giderilerek tek birleşik PR ile main'e taşındı.
 - İçerik dosyaları özgün PR blob'larıyla birebir aynıdır; yukarıdaki görev kayıtlarının tamamı korunmuştur.
 - Repoda CI workflow'u bulunmadığından yeşil CI kanıtı yoktur; bu kayıt canlı yayın onayı değildir.
+
+## Birleşik taşıma (2026-12-31)
+- PR #16–21 içerikleri birleşik PR ile main'e taşındı: mobil tarife, para gönderme ve gaz faturası rehberleri; hesaplayıcı bağlantıları; SEO spec; Impressum/Datenschutz taslakları.
+- Kopya PR #10, #11, #12 kapatıldı (içerik main'de).
+- CI workflow yok; yeşil CI kanıtı yok. Merge canlı yayın onayı değildir.
