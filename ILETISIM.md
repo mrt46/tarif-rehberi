@@ -12,3 +12,13 @@ Her görev ayrı branch+PR.
 9. Karşılaştırma tablosu bileşeni: sıralama, filtre, Werbung işaretleme.
 10. Görsel dil: ikon seti, illüstrasyon yönü, boş durumlar.
 Her görev ayrı branch+PR; önce spec, sonra uygulama.
+
+
+## 2026-12-31 — GPT rakip analizi
+- **Branch:** gpt/2026-12-31-rakip-analizi
+- **Rapor:** docs/arastirma/rakip-analizi-almanya-turkce-tarife-rehberleri.md
+- **Durum:** Muse bağımsız doğrulaması bekliyor.
+- **Kanıt:** Tarefe, DSL-Energie, BIELENET, Strom-Freund, Paragotr, BizimSIM, Verivox ve Verbraucherzentrale kamuya açık sayfaları 31.12.2026 tarihinde incelendi.
+- **Bulgular:** Rakipler çok dilli satış/danışmanlık, dikey karşılaştırma ve Almanca ulusal portal modellerine ayrılıyor. Önerilen konumlandırma: “önce anla, sonra karşılaştır”; Türkçe fatura/sözleşme eğitimi, tarihli kaynaklar, metodoloji ve komisyon bağımsız sıralama.
+- **Sınırlama:** Tarefe ve Strom-Freund sayfalarının tam içeriği araçla açılamadı; dizin özetiyle sınırlı bulgular işaretlendi. Teknik SEO/trafik/dönüşüm ölçülmedi; rakip iddiaları bağımsız gerçek olarak sunulmadı.
+- **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı mevcut değil. PR doküman/araştırma; Muse doğrulaması ve CI çözümü olmadan merge edilmemeli.
