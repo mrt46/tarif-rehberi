@@ -12,3 +12,11 @@ Her görev ayrı branch+PR.
 9. Karşılaştırma tablosu bileşeni: sıralama, filtre, Werbung işaretleme.
 10. Görsel dil: ikon seti, illüstrasyon yönü, boş durumlar.
 Her görev ayrı branch+PR; önce spec, sonra uygulama.
+
+
+## 2026-12-31 — GPT 12 haftalık içerik planı
+- **Branch:** `gpt/2026-12-31-12-haftalik-icerik-plani`
+- **Belge:** `docs/12-haftalik-icerik-yayin-plani.md`
+- **Durum:** editoryal plan PR'ı; fiyat veya affiliate anlaşması yok.
+- **Kapsam:** 12 hafta için konu, arama niyeti, birincil kaynak türü, affiliate uygunluğu ve iç link sırası tanımlandı.
+- **Güven:** Fiyat/bonus/hız iddiaları yayın öncesi tarihli birincil kaynakla doğrulanacak; komisyon editoryal sıralamayı etkilemeyecek; Werbung/Anzeige açık işaretlenecek.
