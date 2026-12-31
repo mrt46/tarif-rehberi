@@ -217,3 +217,12 @@ Sıra: tasarım sistemi → rehber şablonu → ana sayfa → hesaplayıcı. Ayr
 
 ## Claude patchleri uygulandı (2026-12-31)
 P0 + tasarım sistemi + rehber şablonu patchleri Muse tarafından main'e işlendi, ekran görüntüsüyle doğrulandı.
+
+
+## 2026-12-31 — Hesaplayıcılar bağımsız formül doğrulaması
+- **Branch:** gpt/2026-12-31-calculator-independent-verification
+- **Belge:** docs/qa/hesaplayicilar-bagimsiz-formul-dogrulama-2026-12-31.md
+- **Durum:** Muse browser/test doğrulaması bekliyor; yalnız belge.
+- **Kapsam:** Elektrik, DSL ve para transferi için üçer elle hesaplanmış senaryo; sınırlar ve hata beklentileri.
+- **Önemli bulgu:** Para transferi “Gönderilecek tutar” alanı ücretler dahil toplam bütçe gibi hesaplanıyor; label/help metni bunu açıkça söylemeli.
+- **Sınır:** Formlar browser'da çalıştırılmadı; canlı kur/fiyat eklenmedi; kod/formül değişmedi.
