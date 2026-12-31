@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Tarife karşılaştırma — Tarif Rehberi</title>
+  <style>
+    :root{--ink:#142B3A;--primary:#087E8B;--bg:#F7F9FA;--muted:#4B6472;--border:#DCE5E9}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+    .wrap{width:min(calc(100% - 32px),1120px);margin:auto}
+    header,footer{background:#fff;border-block:1px solid var(--border);padding:1rem 0}
+    a{color:var(--primary)}
+    main{padding:2rem 0 4rem}
+    h1{font-size:clamp(2rem,4vw,2.8rem);line-height:1.15;letter-spacing:-.03em}
+    .muted{color:var(--muted);max-width:760px}
+    .panel{background:#fff;border:1px solid var(--border);border-radius:14px;padding:1.25rem}
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><a href="../">← Tarif Rehberi</a></div></header>
+  <main class="wrap">
+    <h1>Tarife karşılaştırma</h1>
+    <p class="muted">Teklifleri yalnızca kaynak, tarih, normal fiyat, kampanya süresi, tek seferlik ücret ve sözleşme koşulları doğrulandığında listeleriz. Reklam/affiliate bağlantıları açıkça işaretlenir; komisyon sıralamayı etkilemez.</p>
+    <section class="panel" aria-label="Tarife karşılaştırma tablosu">
+      <tariff-comparison></tariff-comparison>
+    </section>
+    <p class="muted">Şu anda kaynakla doğrulanmış teklif verisi yüklenmedi. Bu nedenle örnek fiyat veya sağlayıcı sıralaması gösterilmiyor. Teklifler adres ve teknolojiye göre değişebilir.</p>
+  </main>
+  <footer><div class="wrap">Tarif Rehberi · Fiyat kontrol tarihi, her teklif satırında ayrıca gösterilir.</div></footer>
+  <script src="../components/tariff-comparison.js" defer></script>
+</body>
+</html>

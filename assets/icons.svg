@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="icon-internet" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 9.5a13 13 0 0 1 18 0"/>
+      <path d="M6.5 13a8 8 0 0 1 11 0"/>
+      <path d="M10 16.5a3 3 0 0 1 4 0"/>
+      <path d="M4 19h16v2H4z"/>
+      <path d="M7 19v-2m10 2v-2"/>
+    </g>
+  </symbol>
+  <symbol id="icon-electricity" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M13.5 2.5 5.8 13h5.4l-.7 8.5L18.2 11h-5.4z"/>
+    </g>
+  </symbol>
+  <symbol id="icon-transfer" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 7h15m-4-4 4 4-4 4"/>
+      <path d="M21 17H6m4 4-4-4 4-4"/>
+      <circle cx="12" cy="12" r="2.2"/>
+    </g>
+  </symbol>
+  <symbol id="icon-calculator" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="5" y="2.5" width="14" height="19" rx="2"/>
+      <path d="M8 6h8v3H8zM8.5 13h.01M12 13h.01M15.5 13h.01M8.5 17h.01M12 17h.01M15.5 17h.01"/>
+    </g>
+  </symbol>
+  <symbol id="icon-source-check" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 2.5h8l4 4v6"/>
+      <path d="M14 2.5v4h4"/>
+      <path d="M6 2.5v19h7"/>
+      <path d="M9 11h5M9 15h3"/>
+      <circle cx="17.5" cy="17.5" r="4"/>
+      <path d="m15.7 17.5 1.2 1.2 2.4-2.6"/>
+    </g>
+  </symbol>
+  <symbol id="icon-empty-search" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="10.5" cy="10.5" r="6.5"/>
+      <path d="m15.5 15.5 5 5"/>
+      <path d="M8 10.5h5"/>
+      <path d="M10.5 8v5"/>
+    </g>
+  </symbol>
+</svg>

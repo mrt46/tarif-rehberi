@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Elektrik maliyeti, DSL hız ihtiyacı ve para transferi maliyetini kendi girdilerinizle hesaplayın.">
+  <title>Hesaplayıcılar — Tarif Rehberi</title>
+  <style>
+    :root{--ink:#142B3A;--primary:#087E8B;--accent:#9A5A00;--bg:#F7F9FA;--surface:#fff;--muted:#4B6472;--border:#DCE5E9;--danger:#A12B2B;--ok:#176B45}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:var(--primary);text-underline-offset:.18em}
+    a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+    .wrap{width:min(calc(100% - 32px),980px);margin:auto}
+    header{background:#fff;border-bottom:1px solid var(--border);padding:1rem 0}
+    header a{font-weight:800;text-decoration:none;color:var(--ink)}
+    main{padding:2rem 0 4rem}
+    h1{font-size:clamp(2rem,4vw,2.8rem);line-height:1.15;letter-spacing:-.035em;margin:.2rem 0 .7rem}
+    h2{font-size:1.45rem;margin:0 0 .5rem}
+    h3{font-size:1.05rem;margin:1.2rem 0 .4rem}
+    .intro,.muted{color:var(--muted)}
+    .intro{max-width:760px;margin:0 0 1.6rem}
+    .tool{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:1.35rem;margin:1.2rem 0;box-shadow:0 6px 20px rgba(20,43,58,.045)}
+    .tool>p{color:var(--muted);margin:.3rem 0 1rem}
+    .fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+    label{display:block;font-weight:700;font-size:.92rem;margin-bottom:.3rem}
+    input,select{width:100%;min-height:46px;padding:.65rem .75rem;border:1px solid #9AABB4;border-radius:8px;background:#fff;color:var(--ink);font:inherit}
+    input:focus,select:focus{border-color:var(--primary)}
+    .hint{display:block;color:var(--muted);font-size:.82rem;margin-top:.25rem}
+    button{min-height:46px;padding:.65rem 1rem;border:0;border-radius:8px;background:var(--primary);color:#fff;font:inherit;font-weight:800;cursor:pointer;margin-top:1rem}
+    button:hover{background:#06636D}
+    .result{margin-top:1rem;padding:1rem;border-radius:10px;background:#EAF3F4;border:1px solid #C8E0E2}
+    .result[hidden]{display:none}
+    .error{background:#FFF0F0;border-color:#E9B7B7;color:var(--danger)}
+    .result strong{color:var(--ink)}
+    .result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin-top:.7rem}
+    .metric{background:#fff;border:1px solid var(--border);border-radius:8px;padding:.75rem}
+    .metric span{display:block;color:var(--muted);font-size:.83rem}
+    .metric strong{font-size:1.2rem}
+    .provider-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+    .provider{border:1px solid var(--border);border-radius:10px;padding:.9rem}
+    .provider h3{margin:0 0 .7rem}
+    .provider label{font-size:.82rem}
+    .provider input{margin-bottom:.55rem}
+    .table-wrap{overflow-x:auto;margin-top:.9rem}
+    table{width:100%;border-collapse:collapse;min-width:540px;background:#fff}
+    th,td{text-align:left;padding:.65rem;border-bottom:1px solid var(--border)}
+    th{font-size:.85rem;background:#F1F5F6}
+    .notice{font-size:.88rem;color:var(--muted);border-left:3px solid var(--accent);padding:.5rem .8rem;margin-top:1rem}
+    footer{border-top:1px solid var(--border);padding:1.3rem 0;color:var(--muted);font-size:.88rem;background:#fff}
+    @media(max-width:680px){.fields,.result-grid{grid-template-columns:1fr}.provider-grid{grid-template-columns:1fr}.tool{padding:1rem}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><a href="../">← Tarif Rehberi</a></div></header>
+  <main class="wrap">
+    <h1>Hesaplayıcılar</h1>
+    <p class="intro">Kendi tüketim, tarife ve teklif bilgilerinizi girin. Hesaplamalar bu sayfada, tarayıcınızda yapılır. Hiçbir sağlayıcı fiyatı veya döviz kuru otomatik olarak varsayılmaz.</p>
+
+    <section class="tool" aria-labelledby="electric-title">
+      <h2 id="electric-title">1. Elektrik maliyeti ve Abschlag</h2>
+      <p>Yıllık tüketim, brüt Arbeitspreis ve Grundpreis üzerinden tahmini yıllık maliyeti ve mevcut avanslarla farkı hesaplayın.</p>
+      <form id="electric-form" novalidate>
+        <div class="fields">
+          <div><label for="kwh">Yıllık tüketim (kWh)</label><input id="kwh" name="kwh" type="number" min="0" step="any" required inputmode="decimal"><span class="hint">Son faturanızdaki yıllık kWh değerini girin.</span></div>
+          <div><label for="work-price">Arbeitspreis (brüt, ct/kWh)</label><input id="work-price" name="work-price" type="number" min="0" step="any" required inputmode="decimal"></div>
+          <div><label for="base-price">Grundpreis (brüt, €/yıl)</label><input id="base-price" name="base-price" type="number" min="0" step="any" required inputmode="decimal"></div>
+          <div><label for="advance">Aylık Abschlag (€)</label><input id="advance" name="advance" type="number" min="0" step="any" required inputmode="decimal"><span class="hint">Her ay ödediğiniz avans tutarı.</span></div>
+        </div>
+        <button type="submit">Elektrik maliyetini hesapla</button>
+      </form>
+      <div id="electric-result" class="result" role="status" aria-live="polite" hidden></div>
+      <p class="notice">Formül: yıllık kWh × Arbeitspreis (€/kWh) + yıllık Grundpreis. Fiyat dönem değişikliği, bonus, sayaç ek ücretleri ve özel vergi kalemleri dahil değildir. Fiyat girdilerini güncel sözleşmenizden alın.</p>
+    </section>
+
+    <section class="tool" aria-labelledby="dsl-title">
+      <h2 id="dsl-title">2. DSL hız ihtiyacı</h2>
+      <p>Aynı anda izlenen yayın ve yapılan Zoom grup toplantılarına göre yaklaşık download/upload ihtiyacını hesaplayın.</p>
+      <form id="dsl-form" novalidate>
+        <div class="fields">
+          <div><label for="fhd-streams">Aynı anda Netflix FHD (1080p) yayın</label><input id="fhd-streams" type="number" min="0" max="20" step="1" value="1" required></div>
+          <div><label for="uhd-streams">Aynı anda Netflix UHD (4K) yayın</label><input id="uhd-streams" type="number" min="0" max="20" step="1" value="0" required></div>
+          <div><label for="zoom-calls">Aynı anda Zoom grup toplantısı</label><input id="zoom-calls" type="number" min="0" max="10" step="1" value="1" required></div>
+          <div><label for="zoom-quality">Zoom görüntü kalitesi</label><select id="zoom-quality"><option value="720">720p HD grup</option><option value="1080">1080p Full HD grup</option></select></div>
+          <div><label for="headroom">Ek kapasite payı (%)</label><input id="headroom" type="number" min="0" max="100" step="1" value="25" required><span class="hint">Varsayılan %25; düzenlenebilir planlama varsayımıdır.</span></div>
+        </div>
+        <button type="submit">Hız ihtiyacını hesapla</button>
+      </form>
+      <div id="dsl-result" class="result" role="status" aria-live="polite" hidden></div>
+      <p class="notice">Netflix FHD 5 Mbit/s, UHD 15 Mbit/s önerir. Zoom grup 720p için 2,6/1,8 Mbit/s; 1080p için 3,8/3,0 Mbit/s download/upload gereksinimi bildirir. Oyun gecikmesi, Wi-Fi, VPN, arka plan indirmeleri ve bina içi tesisat bu hesaba dahil değildir. Sonuç tarife garantisi değildir.</p>
+    </section>
+
+    <section class="tool" aria-labelledby="transfer-title">
+      <h2 id="transfer-title">3. Para transferi maliyeti</h2>
+      <p>Aynı toplam EUR bütçesi için sağlayıcı tekliflerini girin. Ücretleri bütçeden düşüp kur uyguladıktan sonra alıcıya geçecek TRY miktarına göre sıralayın.</p>
+      <form id="transfer-form" novalidate>
+        <div class="fields">
+          <div><label for="send-amount">Toplam bütçeniz (transfer + ücretler, EUR)</label><input id="send-amount" type="number" min="0.01" step="any" required inputmode="decimal"></div>
+          <div><label for="reference-rate">Referans kur (TRY / EUR), isteğe bağlı</label><input id="reference-rate" type="number" min="0" step="any" inputmode="decimal"><span class="hint">Örn. resmi referans kuru; kaynağı ve tarihini ayrıca not edin.</span></div>
+        </div>
+        <div class="provider-grid">
+          <fieldset class="provider">
+            <legend><strong>Teklif A</strong></legend>
+            <label for="name-a">Sağlayıcı adı</label><input id="name-a" type="text" maxlength="60">
+            <label for="fee-a">Transfer ücreti (€)</label><input id="fee-a" type="number" min="0" step="any" inputmode="decimal">
+            <label for="rate-a">Teklif kuru (TRY/EUR)</label><input id="rate-a" type="number" min="0" step="any" inputmode="decimal">
+            <label for="extra-a">Ek banka/kart ücreti (€)</label><input id="extra-a" type="number" min="0" step="any" inputmode="decimal" value="0">
+          </fieldset>
+          <fieldset class="provider">
+            <legend><strong>Teklif B</strong></legend>
+            <label for="name-b">Sağlayıcı adı</label><input id="name-b" type="text" maxlength="60">
+            <label for="fee-b">Transfer ücreti (€)</label><input id="fee-b" type="number" min="0" step="any" inputmode="decimal">
+            <label for="rate-b">Teklif kuru (TRY/EUR)</label><input id="rate-b" type="number" min="0" step="any" inputmode="decimal">
+            <label for="extra-b">Ek banka/kart ücreti (€)</label><input id="extra-b" type="number" min="0" step="any" inputmode="decimal" value="0">
+          </fieldset>
+          <fieldset class="provider">
+            <legend><strong>Teklif C</strong></legend>
+            <label for="name-c">Sağlayıcı adı</label><input id="name-c" type="text" maxlength="60">
+            <label for="fee-c">Transfer ücreti (€)</label><input id="fee-c" type="number" min="0" step="any" inputmode="decimal">
+            <label for="rate-c">Teklif kuru (TRY/EUR)</label><input id="rate-c" type="number" min="0" step="any" inputmode="decimal">
+            <label for="extra-c">Ek banka/kart ücreti (€)</label><input id="extra-c" type="number" min="0" step="any" inputmode="decimal" value="0">
+          </fieldset>
+        </div>
+        <button type="submit">Teklifleri karşılaştır</button>
+      </form>
+      <div id="transfer-result" class="result" role="status" aria-live="polite" hidden></div>
+      <p class="notice">Her sağlayıcının aynı anda alınmış gerçek teklif kuru ve tüm ücretlerini girin. Bu araç canlı fiyat çekmez, sağlayıcı tavsiye etmez ve banka/ödeme kuruluşu değildir. Limit, ödeme yöntemi, alıcı teslim şekli, kur marjı ve hafta sonu farkını sağlayıcıdan teyit edin.</p>
+    </section>
+
+    <section class="tool">
+      <h2>Formüller ve kaynaklar</h2>
+      <ul>
+        <li><a href="https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html" target="_blank" rel="noopener noreferrer">Bundesnetzagentur — Arbeitspreis ve Grundpreis</a></li>
+        <li><a href="https://help.netflix.com/tr/node/306" target="_blank" rel="noopener noreferrer">Netflix — önerilen internet hızları</a></li>
+        <li><a href="https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066166" target="_blank" rel="noopener noreferrer">Zoom — HD grup toplantısı bant genişliği</a></li>
+      </ul>
+      <p class="muted">Kaynak kontrol tarihi: 31.12.2026. Sonuçlar tahmindir; sözleşme, sağlayıcı teklifi veya hukuki/finansal tavsiye yerine geçmez.</p>
+    </section>
+  </main>
+  <footer><div class="wrap">Tarif Rehberi · Hesaplamalar tarayıcıda yapılır; veriler sunucuya gönderilmez.</div></footer>
+  <script>
+    "use strict";
+    const euro = value => new Intl.NumberFormat("tr-TR", {style:"currency",currency:"EUR"}).format(value);
+    const number = (value, digits=2) => new Intl.NumberFormat("tr-TR", {maximumFractionDigits:digits}).format(value);
+    function showResult(element, content, isError=false) {
+      element.replaceChildren();
+      element.hidden = false;
+      element.classList.toggle("error", isError);
+      const p = document.createElement("p");
+      p.textContent = content;
+      element.append(p);
+    }
+    function readNumber(id, label, options={}) {
+      const field = document.getElementById(id);
+      const raw = field.value.trim();
+      if (raw === "") throw new Error(label + " alanını doldurun.");
+      const value = Number(raw);
+      if (!Number.isFinite(value)) throw new Error(label + " geçerli bir sayı olmalı.");
+      if (options.min !== undefined && value < options.min) throw new Error(label + " en az " + options.min + " olmalı.");
+      if (options.max !== undefined && value > options.max) throw new Error(label + " en fazla " + options.max + " olmalı.");
+      if (options.integer && !Number.isInteger(value)) throw new Error(label + " tam sayı olmalı.");
+      return value;
+    }
+    function addMetric(parent, label, value) {
+      const box = document.createElement("div");
+      box.className = "metric";
+      const caption = document.createElement("span");
+      caption.textContent = label;
+      const strong = document.createElement("strong");
+      strong.textContent = value;
+      box.append(caption, strong);
+      parent.append(box);
+    }
+
+    document.getElementById("electric-form").addEventListener("submit", event => {
+      event.preventDefault();
+      const out = document.getElementById("electric-result");
+      try {
+        const kwh = readNumber("kwh", "Yıllık tüketim", {min:0});
+        const price = readNumber("work-price", "Arbeitspreis", {min:0});
+        const base = readNumber("base-price", "Grundpreis", {min:0});
+        const advance = readNumber("advance", "Aylık Abschlag", {min:0});
+        const annualEnergy = kwh * price / 100;
+        const annual = annualEnergy + base;
+        const advances = advance * 12;
+        const difference = annual - advances;
+        out.replaceChildren();
+        out.hidden = false;
+        out.classList.remove("error");
+        const heading = document.createElement("strong");
+        heading.textContent = "Tahmini sonuç";
+        const grid = document.createElement("div");
+        grid.className = "result-grid";
+        addMetric(grid, "Yıllık enerji maliyeti", euro(annualEnergy));
+        addMetric(grid, "Tahmini yıllık toplam", euro(annual));
+        addMetric(grid, "Aylık ortalama", euro(annual / 12));
+        addMetric(grid, "12 aylık Abschlag toplamı", euro(advances));
+        addMetric(grid, difference > 0 ? "Tahmini ek ödeme" : difference < 0 ? "Tahmini Guthaben" : "Tahmini fark", euro(Math.abs(difference)));
+        out.append(heading, grid);
+      } catch (error) { showResult(out, error.message, true); }
+    });
+
+    document.getElementById("dsl-form").addEventListener("submit", event => {
+      event.preventDefault();
+      const out = document.getElementById("dsl-result");
+      try {
+        const fhd = readNumber("fhd-streams", "FHD yayın sayısı", {min:0,max:20,integer:true});
+        const uhd = readNumber("uhd-streams", "UHD yayın sayısı", {min:0,max:20,integer:true});
+        const calls = readNumber("zoom-calls", "Zoom toplantı sayısı", {min:0,max:10,integer:true});
+        const reserve = readNumber("headroom", "Ek kapasite payı", {min:0,max:100});
+        const zoomQuality = document.getElementById("zoom-quality").value;
+        const zoomDown = zoomQuality === "1080" ? 3.8 : 2.6;
+        const zoomUp = zoomQuality === "1080" ? 3.0 : 1.8;
+        const factor = 1 + reserve / 100;
+        const download = (fhd * 5 + uhd * 15 + calls * zoomDown) * factor;
+        const upload = calls * zoomUp * factor;
+        out.replaceChildren();
+        out.hidden = false;
+        out.classList.remove("error");
+        const heading = document.createElement("strong");
+        heading.textContent = "Yaklaşık eşzamanlı bant genişliği";
+        const grid = document.createElement("div");
+        grid.className = "result-grid";
+        addMetric(grid, "Download ihtiyacı", number(download,1) + " Mbit/s");
+        addMetric(grid, "Upload ihtiyacı", number(upload,1) + " Mbit/s");
+        const note = document.createElement("p");
+        note.className = "hint";
+        note.textContent = "Bu hesap yalnız girilen yayın ve Zoom toplantılarını kapsar. Diğer ev kullanımı, Wi-Fi, gecikme ve hat kararlılığı ayrıca değerlendirilmelidir.";
+        out.append(heading, grid, note);
+      } catch (error) { showResult(out, error.message, true); }
+    });
+
+    document.getElementById("transfer-form").addEventListener("submit", event => {
+      event.preventDefault();
+      const out = document.getElementById("transfer-result");
+      try {
+        const amount = readNumber("send-amount", "Gönderilecek tutar", {min:0.01});
+        const referenceRaw = document.getElementById("reference-rate").value.trim();
+        const reference = referenceRaw === "" ? null : Number(referenceRaw);
+        if (reference !== null && (!Number.isFinite(reference) || reference <= 0)) throw new Error("Referans kur pozitif bir sayı olmalı.");
+        const offers = [];
+        for (const suffix of ["a","b","c"]) {
+          const name = document.getElementById("name-" + suffix).value.trim();
+          const feeRaw = document.getElementById("fee-" + suffix).value.trim();
+          const rateRaw = document.getElementById("rate-" + suffix).value.trim();
+          const extraRaw = document.getElementById("extra-" + suffix).value.trim();
+          if (!name && !feeRaw && !rateRaw && (!extraRaw || extraRaw === "0")) continue;
+          if (!name || feeRaw === "" || rateRaw === "") throw new Error("Doldurulan her teklif için ad, transfer ücreti ve teklif kuru zorunludur.");
+          const fee = Number(feeRaw);
+          const rate = Number(rateRaw);
+          const extra = extraRaw === "" ? 0 : Number(extraRaw);
+          if (![fee,rate,extra].every(Number.isFinite) || fee < 0 || extra < 0 || rate <= 0) throw new Error(name + ": ücretler negatif olamaz ve kur pozitif olmalı.");
+          if (fee + extra >= amount) throw new Error(name + ": ücretler gönderim tutarından küçük olmalı.");
+          const recipient = (amount - fee - extra) * rate;
+          offers.push({name,fee,extra,rate,recipient,totalFees:fee+extra});
+        }
+        if (!offers.length) throw new Error("En az bir teklif girin.");
+        offers.sort((a,b) => b.recipient - a.recipient);
+        out.replaceChildren();
+        out.hidden = false;
+        out.classList.remove("error");
+        const heading = document.createElement("strong");
+        heading.textContent = "Alıcıya ulaşan tutara göre karşılaştırma";
+        const summary = document.createElement("p");
+        summary.textContent = "En yüksek hesaplanan alıcı tutarı: " + offers[0].name + " — " + number(offers[0].recipient,2) + " TRY.";
+        const wrapper = document.createElement("div");
+        wrapper.className = "table-wrap";
+        const table = document.createElement("table");
+        const thead = document.createElement("thead");
+        const headRow = document.createElement("tr");
+        for (const label of ["Sıra","Sağlayıcı","Toplam ücret","Teklif kuru","Alıcıya geçen",...(reference !== null ? ["Referans kurdan fark"] : [])]) {
+          const th = document.createElement("th"); th.textContent = label; headRow.append(th);
+        }
+        thead.append(headRow);
+        const tbody = document.createElement("tbody");
+        offers.forEach((offer,index) => {
+          const row = document.createElement("tr");
+          const values = [String(index+1),offer.name,euro(offer.totalFees),number(offer.rate,5) + " TRY/EUR",number(offer.recipient,2) + " TRY"];
+          if (reference !== null) values.push(number(amount * reference - offer.recipient,2) + " TRY");
+          values.forEach(value => { const td=document.createElement("td"); td.textContent=value; row.append(td); });
+          tbody.append(row);
+        });
+        table.append(thead,tbody);
+        wrapper.append(table);
+        out.append(heading,summary,wrapper);
+        if (reference !== null) {
+          const ref = document.createElement("p");
+          ref.className = "hint";
+          ref.textContent = "Referans tutar: " + number(amount * reference,2) + " TRY (toplam bütçe × girilen referans kur). Tablodaki fark, referans tutardan daha az ulaşan tutarı gösterir; bu kur canlı teklif değildir.";
+          out.append(ref);
+        }
+      } catch (error) { showResult(out, error.message, true); }
+    });
+  </script>
+</body>
+</html>
