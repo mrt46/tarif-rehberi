@@ -12,3 +12,12 @@ Her görev ayrı branch+PR.
 9. Karşılaştırma tablosu bileşeni: sıralama, filtre, Werbung işaretleme.
 10. Görsel dil: ikon seti, illüstrasyon yönü, boş durumlar.
 Her görev ayrı branch+PR; önce spec, sonra uygulama.
+
+
+## 2026-12-31 — GPT hesaplayıcılar spec'i
+- **Branch:** `gpt/2026-12-31-hesaplayicilar-spec`
+- **Belge:** `docs/specs/hesaplayicilar-spec.md`
+- **Durum:** Muse/kullanıcı spec onayı bekliyor; kod yok.
+- **Araçlar:** Elektrik cihaz tüketimi + kullanıcı tarifesiyle maliyet; Netflix/Zoom kaynaklı DSL download/upload ihtiyacı; kullanıcı teklif girdileri + ECB referansıyla EUR→TRY transfer maliyeti.
+- **Güven:** Otomatik fiyat/kur/sağlayıcı API yok; tüm girdiler tarayıcıda kalır. ECB kuru işlem kuru değildir. Affiliate sıralamayı etkilemez.
+- **CI önkoşulu:** Main'de workflow bulunmadığı için kod PR'ından önce Node test workflow'u ayrı PR olarak eklenip yeşil çalıştırılmalı.
