@@ -132,6 +132,8 @@ class TariffComparison extends HTMLElement {
     const technologyLabel = document.createElement("label");
     technologyLabel.textContent = "Teknoloji / kategori";
     const technology = document.createElement("select");
+    technology.id = "offer-technology";
+    technologyLabel.htmlFor = technology.id;
     technology.setAttribute("aria-label", "Teknoloji veya kategori filtresi");
     const allOption = document.createElement("option");
     allOption.value = "";
@@ -148,6 +150,8 @@ class TariffComparison extends HTMLElement {
     const priceLabel = document.createElement("label");
     priceLabel.textContent = "Normal fiyat üst sınırı (€)";
     const maxPrice = document.createElement("input");
+    maxPrice.id = "offer-max-price";
+    priceLabel.htmlFor = maxPrice.id;
     maxPrice.type = "number";
     maxPrice.min = "0";
     maxPrice.step = "any";
@@ -157,6 +161,8 @@ class TariffComparison extends HTMLElement {
     const sortLabel = document.createElement("label");
     sortLabel.textContent = "Sırala";
     const sort = document.createElement("select");
+    sort.id = "offer-sort";
+    sortLabel.htmlFor = sort.id;
     sort.setAttribute("aria-label", "Teklifleri sıralama");
     [["provider","Sağlayıcı adı"],["monthlyPrice","Normal aylık fiyat (artan)"],["downloadMbps","Download hızı (azalan)"],["contractMonths","Minimum süre (artan)"]].forEach(([value,label]) => {
       const option = document.createElement("option");
