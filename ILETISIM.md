@@ -195,3 +195,14 @@ Bu alanda ve çeşitli alanlarda (ABD, Alman siteler, Avusturya ve diğer para g
 - **Karşı argüman:** Yalnız reklam modeli trafik ölçeği ister; reklam geliri emek ve işletme maliyetleri düşülmeden kâr değildir. Reklam, ana iş modeli değil ölçülmüş tamamlayıcı kanal olarak test edilmeli.
 - **Kaynak:** Google AdSense resmi Page RPM, revenue share ve gelir faktörleri sayfaları.
 - **Sınır:** AdSense hesabı/başvurusu, reklam kodu, affiliate başvurusu, ücretli servis veya harcama yok. CI/Browser QA yeşil iddia edilmiyor; Muse incelemesi bekleniyor.
+
+## Claude site analizi P0/P1 görevleri (2026-12-31)
+Rapor: docs/arastirma/2026-12-31-site-analizi.md
+P0: 1) DSL/elektrik rehberlerinde "Yayın öncesi" iç kontrol listesini HTML'den kaldır.
+2) Ana sayfa "hesaplama sonucu sunmaz" metnini düzelt (hesaplayıcılar mevcut).
+3) Impressum/Datenschutz gerçek sayfa (kullanıcı onayı), footer iç notu kaldır.
+P1: 4) Tipografi kök CSS: body/a temel stilleri ortak tokens/base CSS'e taşı.
+5) /karsilastirma/ linkini menüye ekle.
+6) Mobil ve gaz rehberlerini ana sayfaya ekle, "Tüm rehberler" linki.
+7) ECB link etiketini "European Central Bank" yap.
+Sıra: tasarım sistemi → rehber şablonu → ana sayfa → hesaplayıcı. Ayrı branch+PR, ekran görüntüsü.
