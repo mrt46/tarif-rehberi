@@ -34,11 +34,11 @@ Hariç: oyun gecikmesi, Wi-Fi kalitesi, bina içi kablolama, VPN, bulut yedeklem
 Kaynaklar: Netflix Help Center hız önerileri; Zoom Support grup video toplantısı bant genişliği gereksinimleri (31.12.2026 kontrol).
 
 ## 3. Para transferi maliyeti
-Girdiler: gönderilen EUR tutarı; her sağlayıcı için sağlayıcı adı, toplam transfer ücreti EUR, teklif kuru TRY/EUR, banka/kart gibi ek masraf EUR.
+Girdiler: gönderici toplam bütçesi (transfer + ücretler dahil EUR); her sağlayıcı için sağlayıcı adı, toplam transfer ücreti EUR, teklif kuru TRY/EUR, banka/kart gibi ek masraf EUR.
 
-- Net gönderilen = gönderilen EUR − transfer ücreti − ek masraf.
-- Alıcıya ulaşan = net gönderilen × sağlayıcı kuru.
-- Kullanıcı referans kuru girerse karşılaştırma referansı = gönderilen EUR × referans kuru; kayıp TRY = referans tutar − alıcıya ulaşan.
+- Net transfer tutarı = gönderici toplam bütçesi − transfer ücreti − ek masraf.
+- Alıcıya ulaşan = net transfer tutarı × sağlayıcı kuru.
+- Kullanıcı referans kuru girerse karşılaştırma referansı = toplam bütçe × referans kuru; fark TRY = referans tutar − alıcıya ulaşan.
 - Sıralama yalnız alıcıya geçen TRY miktarına göre; eşitlikte toplam ücret ve kur ayrı gösterilir.
 
 Kur girdisi sağlayıcının teklif ekranından aynı anda alınmalıdır. Fiyat/kur canlı API ile çekilmez; araç canlı fiyat iddiasında bulunmaz. Limit, ödeme yöntemi, alıcı teslim şekli, hafta sonu marjı ve banka ek ücretleri sağlayıcıdan teyit edilmelidir.
@@ -49,7 +49,7 @@ Kur girdisi sağlayıcının teklif ekranından aynı anda alınmalıdır. Fiyat
 - 2.000 kWh, 30 ct/kWh, 120 €/yıl temel ücret = 720 €/yıl.
 - 100 € aylık avans ile aynı örnek = 480 € tahmini Guthaben.
 - 2 Netflix FHD + 1 UHD + 1 Zoom grup 720p, %25 rezerv = 34.5 Mbit/s download; 2.25 Mbit/s upload.
-- Transferde net gönderim negatif olursa satır reddedilmeli.
+- Transferde net transfer tutarı sıfır veya negatif olursa satır reddedilmeli.
 - Aynı tutar/kuru daha yüksek toplam ücret alan sağlayıcı daha az alıcı tutarı göstermeli.
 - Transfer kuru veya ücretleri boşsa sonuç üretilmemeli.
 - Tüm girdiler sayfa yenilendiğinde kalıcı saklanmamalı; harici network request yapılmamalı.
