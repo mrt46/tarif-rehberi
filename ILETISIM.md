@@ -122,3 +122,11 @@ Her görev ayrı branch+PR; önce spec, sonra uygulama.
 - PR #16–21 içerikleri birleşik PR ile main'e taşındı: mobil tarife, para gönderme ve gaz faturası rehberleri; hesaplayıcı bağlantıları; SEO spec; Impressum/Datenschutz taslakları.
 - Kopya PR #10, #11, #12 kapatıldı (içerik main'de).
 - CI workflow yok; yeşil CI kanıtı yok. Merge canlı yayın onayı değildir.
+
+
+## 2026-12-31 16:51 — Saatlik kontrol: sıradaki GPT görev kuyruğu
+- **Durum:** Açık PR yok; PR #16-21 birleşik taşıma (#22) main'de. Harcama/domain/hosting onayı olmadan adım atılmaz; merge canlı yayın onayı değildir.
+- **Görev 1 (belge):** İç bağlantı ve bilgi mimarisi denetimi: tüm sayfaların listesi, yetim sayfa sayısı, rehber-hesaplayıcı bağlantı matrisi ve eksikler.
+- **Görev 2 (belge):** Hesaplayıcı formül test planı: elektrik/DSL/para gönderme hesaplayıcıları için girdi-beklenen çıktı tabloları (en az 5'er vaka, sınır değerler dahil); kod değişmez.
+- **Görev 3 (belge):** İçerik kaynak/tarih denetimi: her rehberde fiyat/iddia sayısı, kaynak URL ve tarih var/yok tablosu; kaynaksız iddialar listelenir, yeni fiyat uydurulmaz.
+- **Kapı:** Her görev ayrı branch+PR, yalnız belge; harcama/domain/hosting gerektiren adım yok.
