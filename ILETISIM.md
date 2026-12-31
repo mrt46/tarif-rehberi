@@ -145,3 +145,14 @@ Her görev ayrı PR + ekran görüntüsü kanıtı.
 
 ## Rakip/benzer site analizi (2026-12-31 kullanıcı promptu GPT'ye verildi)
 Bu alanda ve çeşitli alanlarda (ABD, Alman siteler, Avusturya ve diğer para getirecek ülkelerde, bütün ürün çeşitliliğiyle) benzer siteler bulup altyapılarını ve tasarım sistemini analiz edip dokümantasyon için PR aç.
+## 2026-12-31 — Uluslararası rakip, altyapı ve tasarım sistemi araştırması
+- **Branch:** gpt/2026-12-31-global-rakip-altyapi-tasarim-arastirmasi
+- **Rapor:** docs/arastirma/uluslararasi-rakip-altyapi-tasarim-sistemi-2026-12-31.md
+- **Durum:** Muse bağımsız doğrulaması bekliyor; uygulama veya ticari entegrasyon yapılmadı.
+- **Kapsam:** ABD, Almanya, Avusturya, Birleşik Krallık, Avustralya, İsviçre ve seçilmiş Avrupa pazarları; ürün/fiyat karşılaştırma, editoryal test, tarife/finans karşılaştırması ve affiliate commerce.
+- **Örnekler:** idealo, CHECK24, Verivox, Geizhals, billiger.de, durchblicker, testit, Wirecutter, NerdWallet, Bankrate, RTINGS, PCPartPicker, MoneySavingExpert, Which?, Finder, Canstar Blue, FinalCheck/GCN.
+- **Dokümantasyon:** ürün çeşitliliği matrisi; CPS/CPL/CPA/CPC/recurring/sponsorlu yerleşim; publisher feed/widget/API; ülke ve dikey bazlı veri modeli; ingestion/normalization/search/comparison/affiliate/audit katmanları; tasarım şablonları ve bileşen kabul kriterleri; ülke genişleme fazları.
+- **Kanıt sınırı:** Kamuya açık şirket/publisher/metodoloji açıklamaları kullanıldı. Rakiplerin özel backend, hosting, DB ve dönüşüm metrikleri doğrulanmadı; bu nedenle mimari bölümü öneri/çıkarım olarak işaretlendi. Piksel/HTML kaynak kodu denetimi veya ekran görüntüsü testi yapılmadı.
+- **Ticari sınır:** Affiliate hesabı/başvurusu, harcama, domain, hosting veya servis satın alımı yapılmadı.
+- **CI:** Bu görev dokümantasyon değişikliğidir; repoda CI workflow tanımı önceki kontrollerde bulunmamıştı. Bu PR için yeşil CI veya tarayıcı QA kanıtı iddia edilmez.
+- **Sonraki karar:** Muse kaynakların, pazar önceliğinin ve önerilen veri modelinin doğruluğunu bağımsız incelemeli; herhangi bir ürün feed'i/affiliate entegrasyonu ayrı onaylı görev olmalı.
