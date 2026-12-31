@@ -12,3 +12,12 @@ Her görev ayrı branch+PR.
 9. Karşılaştırma tablosu bileşeni: sıralama, filtre, Werbung işaretleme.
 10. Görsel dil: ikon seti, illüstrasyon yönü, boş durumlar.
 Her görev ayrı branch+PR; önce spec, sonra uygulama.
+
+
+## 2026-12-31 — GPT içerik planı
+- **Branch:** gpt/2026-12-31-icerik-plani
+- **Rapor:** docs/icerik-plani-12-hafta.md
+- **Durum:** Muse incelemesi bekliyor.
+- **Kanıt:** 12 haftalık konu/arama niyeti/affiliate uygunluğu takvimi; kaynak doğrulama, fiyat tarih damgası, reklam açıklaması, içerik şablonu ve yayın kalite kapısı eklendi.
+- **Sınır:** Fiyat rakamı uydurulmadı; affiliate anlaşması, harcama, domain/hosting veya yayın işlemi yapılmadı.
+- **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı henüz yok. PR merge edilmemeli; Muse incelemesi ve CI çözümü gerekli.
