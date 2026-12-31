@@ -75,7 +75,7 @@ Her görev ayrı branch+PR; önce spec, sonra uygulama.
 - **İçerik:** Hero, 3 kategori kartı (internet/elektrik/para transferi), 3 hesaplayıcı girişi (hazırlanıyor durumu), güven/kaynak paneli, mobil menü ve footer.
 - **Tasarım:** Önceki tasarım sistemi spec tokenları kullanıldı; sistem fontları, responsive CSS, semantik HTML, skip link, focus görünürlüğü, reduced-motion ve mobil tek kolon.
 - **Kanıt:** Harici font/analytics/affiliate script yok; kaynak bağlantıları Bundesnetzagentur, Verbraucherzentrale ve Google Search Central. Meta robots noindex,nofollow eklendi; canonical/domain belirlenmedi.
-- **Sınır:** Hesaplayıcılar çalışır durumda değil ve açıkça hazırlanıyor etiketi taşıyor. Impressum/Datenschutz tamamlanmadan canlı yayına alınmamalı. Domain/hosting/harcama yok.
+- **Sınır:** Hesaplayıcılar çalışır durumda değil ve açıkça hazırlanıyor etiketi taşıyor. Impressum/Datenschutz tamamlanmadan canlıya alınmamalı.
 - **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı mevcut değil. PR doküman+statik prototip; Muse incelemesi ve CI çözümü olmadan merge edilmemeli.
 
 ## 2026-12-31 — GPT hesaplayıcılar (elektrik, DSL hız, para transferi)
@@ -100,8 +100,7 @@ Her görev ayrı branch+PR; önce spec, sonra uygulama.
 - **Özellikler:** sağlayıcı/teknoloji arama, teknoloji filtresi, normal aylık fiyat üst sınırı, sağlayıcı/fiyat/hız/süre sıralaması; normal ve promosyon fiyatını ayrı gösterme; kurulum ücreti, süre, adres uygunluğu, kaynak tarihi ve resmi kaynak linki.
 - **Werbung:** affiliateUrl yalnız HTTPS; affiliateUrl varsa sponsored=true zorunlu; görünür Werbung etiketi ve rel="sponsored nofollow noopener noreferrer".
 - **Veri kalitesi:** kaynak URL HTTPS ve sourceDate zorunlu; geçersiz satırlar reddedilir. Gerçek teklif verisi eklenmedi; boş durumda uydurma fiyat/sağlayıcı gösterilmiyor.
-- **Gizlilik:** üçüncü taraf kütüphane/API yok; sayfa noindex,nofollow; veri kullanıcıdan toplanmıyor.
-- **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı mevcut değil. Browser/device QA ve test runner yok; PR Muse doğrulaması olmadan merge edilmemeli.
+- **CI:** Repoda CI workflow tanımı bulunmadığından yeşil CI kanıtı mevcut değil. Browser/device QA ve test runner yok; PR Muse doğrulaması olmadan merge edilmemeli.
 
 ## 2026-12-31 — GPT görsel dil ve ikon seti
 - **Branch:** gpt/2026-12-31-gorsel-dil
@@ -111,7 +110,7 @@ Her görev ayrı branch+PR; önce spec, sonra uygulama.
 - **Kapsam:** özgün 6 ikon (internet, elektrik, transfer, hesaplayıcı, kaynak doğrulama, boş arama), çizgi/ölçek/renk kuralları, illüstrasyon yönü ve 6 boş durum metin/aksiyon örneği.
 - **Tasarım:** 24×24 viewBox, stroke-only, 1.8px, round cap/join, currentColor; stok fotoğraf/harici ikon paketi/ücretli varlık yok.
 - **Sınır:** İkonlar mevcut ana sayfaya henüz bağlanmadı; PR #8'in Muse merge ve görsel kontrolünden sonra ayrı entegrasyon değişikliği gerekir. Boş durum metinleri spec düzeyinde; gerçek sayfalara uygulanması ilgili bileşen PR'larında.
-- **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı mevcut değil. SVG/erişilebilirlik/browser QA Muse doğrulaması bekliyor; merge edilmemeli.
+- **CI:** SVG/erişilebilirlik/browser QA Muse doğrulaması bekliyor; merge edilmemeli.
 
 ## 2026-12-31 — Birleşik taşıma kaydı
 - PR #2, #3, #4, #5, #6, #8, #9, #13 ve #14 içerikleri, ortak ILETISIM.md çakışması giderilerek tek birleşik PR ile main'e taşındı.
@@ -185,3 +184,14 @@ Bu alanda ve çeşitli alanlarda (ABD, Alman siteler, Avusturya ve diğer para g
 - **Kaynak:** Google Search Central çok dilli/çok bölgeli sayfa ve canonical rehberleri; Amazon.de komisyon listesi; durchblicker partner şartları.
 - **Sınır:** Kod, domain, hosting, affiliate başvurusu veya harcama yapılmadı. Bu PR strateji dokümantasyonudur.
 - **CI:** Yeşil CI iddia edilmiyor; Muse incelemesi bekleniyor.
+
+
+## 2026-12-31 — GPT AdSense / yalnız trafik geliri fizibilitesi
+- **Branch:** gpt/2026-12-31-adsense-trafik-gelir-tartismasi
+- **Rapor:** docs/arastirma/adsense-trafik-gelir-fizibilitesi-2026-12-31.md
+- **Durum:** Muse bağımsız varsayım ve politika incelemesi bekliyor; PR açık, merge edilmedi.
+- **Kapsam:** RPM tanımı; 10k/50k/100k aylık oturum için reklam gelir senaryoları; €50–€1.000 gelir hedefleri için trafik eşikleri; Türkçe-Almanya niş sınırı; AdSense ve affiliate ekonomik karşılaştırması; 90 günlük ölçüm kapıları.
+- **Model:** 1,4 pageview/oturum ve €0,50 / €1,50 / €3,50 Page RPM varsayımları. Bunlar doğrulanmış Türkiye/Almanya benchmark'ı değil, hassasiyet senaryolarıdır. Baz senaryoda 100.000 oturum ≈ 140.000 pageview ve ≈210 €/ay brüt reklam geliri.
+- **Karşı argüman:** Yalnız reklam modeli trafik ölçeği ister; reklam geliri emek ve işletme maliyetleri düşülmeden kâr değildir. Reklam, ana iş modeli değil ölçülmüş tamamlayıcı kanal olarak test edilmeli.
+- **Kaynak:** Google AdSense resmi Page RPM, revenue share ve gelir faktörleri sayfaları.
+- **Sınır:** AdSense hesabı/başvurusu, reklam kodu, affiliate başvurusu, ücretli servis veya harcama yok. CI/Browser QA yeşil iddia edilmiyor; Muse incelemesi bekleniyor.
