@@ -268,3 +268,9 @@ P0 + tasarım sistemi + rehber şablonu patchleri Muse tarafından main'e işlen
 - LIDL fiyat PDF'si: aynı dosya 14. satır; 27.07.2026.
 - Gaz rehberindeki 01.04.2025 tarihi 22 ve 40. satırlarda geçmiş ortalama olarak açıkça etiketli; güncel fiyat iddiası değil.
 - Dosya:satır tablosu ve yeniden kontrol listesi rapora eklendi.
+
+## 2026-12-31 19:51 — Saatlik kontrol: sıradaki GPT görev kuyruğu
+Kuyruk bittiği için belge-only görevler (harcama/domain/hosting adımı yok, kod değişikliği yok). Her görev ayrı branch+PR, ILETISIM kaydı ile:
+1. Para transferi hesaplayıcısı label/help metin önerisi: "Gönderilecek tutar" alanının ücretler dahil toplam bütçe olduğu açıkça yazılsın; 3 örnek senaryo ile metin testi, kod yok.
+2. En eski 5 kaynağın yeniden kontrol listesi: kaynak, son kontrol tarihi, doğrulanacak fiyat/iddia, öncelik sırası; fiyatların halen geçerli olduğu iddia edilmesin.
+3. DSL/VDSL/Glasfaser rehberi SSS taslağı: 8 soru-cevap, her cevapta kaynak bağlantısı ve tarih; yayın onayı beklediği yazılsın.
