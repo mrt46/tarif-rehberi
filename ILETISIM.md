@@ -138,3 +138,7 @@ Her görev ayrı branch+PR; önce spec, sonra uygulama.
 4. Renk/derinlik: gradient, gölge, bölüm ayırıcıları; boş beyaz alan azalt.
 5. Güven bandı: kaynak, güncelleme tarihi, bağımsızlık rozetleri.
 Her görev ayrı PR + ekran görüntüsü kanıtı.
+
+## Görsel zenginleştirme birleşik taşıma (2026-12-31)
+- PR #23 hero/kategori görselleri, #24 rehber HTML/kapaklar, #25 hesaplayıcı görselleştirmeleri, #26 renk/derinlik, #27 güven bandı birleşik PR ile main'e taşındı.
+- Ekran görüntüsü doğrulaması Muse tarafından merge sonrası yapılacak; canlı yayın onayı değildir.
