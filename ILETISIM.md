@@ -130,3 +130,11 @@ Her görev ayrı branch+PR; önce spec, sonra uygulama.
 - **Görev 2 (belge):** Hesaplayıcı formül test planı: elektrik/DSL/para gönderme hesaplayıcıları için girdi-beklenen çıktı tabloları (en az 5'er vaka, sınır değerler dahil); kod değişmez.
 - **Görev 3 (belge):** İçerik kaynak/tarih denetimi: her rehberde fiyat/iddia sayısı, kaynak URL ve tarih var/yok tablosu; kaynaksız iddialar listelenir, yeni fiyat uydurulmaz.
 - **Kapı:** Her görev ayrı branch+PR, yalnız belge; harcama/domain/hosting gerektiren adım yok.
+
+## Görsel zenginleştirme (2026-12-31 kullanıcı: site yalın, görüntüler eksik)
+1. Hero görseli + kategori kart görselleri (özgün SVG/illüstrasyon, telifsiz).
+2. Rehber sayfalarına kapak görseli + içindekiler + ilgili rehber kartları.
+3. Hesaplayıcılara ikon + sonuç görselleştirme (grafik/çubuk).
+4. Renk/derinlik: gradient, gölge, bölüm ayırıcıları; boş beyaz alan azalt.
+5. Güven bandı: kaynak, güncelleme tarihi, bağımsızlık rozetleri.
+Her görev ayrı PR + ekran görüntüsü kanıtı.
