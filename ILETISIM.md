@@ -21,3 +21,99 @@ Her görev ayrı branch+PR; önce spec, sonra uygulama.
 - **Kanıt:** 12 haftalık konu/arama niyeti/affiliate uygunluğu takvimi; kaynak doğrulama, fiyat tarih damgası, reklam açıklaması, içerik şablonu ve yayın kalite kapısı eklendi.
 - **Sınır:** Fiyat rakamı uydurulmadı; affiliate anlaşması, harcama, domain/hosting veya yayın işlemi yapılmadı.
 - **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı henüz yok. PR merge edilmemeli; Muse incelemesi ve CI çözümü gerekli.
+
+## 2026-12-31 — GPT DSL/VDSL/Glasfaser rehberi taslağı
+- **Branch:** gpt/2026-12-31-dsl-vdsl-glasfaser-rehberi
+- **İçerik:** docs/rehberler/dsl-vdsl-glasfaser-almanya.md
+- **Durum:** Muse kaynak ve editoryal doğrulaması bekliyor.
+- **Kanıt:** Bundesnetzagentur tüketici sözleşme sayfası; Telekom fiyat listesi (03.12.2026); 1&1 fiyat listesi (21.10.2026'dan itibaren); O₂ Home fiyat listesi (07.10.2026) doğrudan kontrol edildi.
+- **Fiyatlar:** Telekom MagentaZuhause M 44,95 €, L 49,95 €, Glasfaser 150 47,95 €, 300 52,95 €; 1&1 DSL 50/100 44,99 €, DSL 250 49,99 € ve 49,95 € bir defalık sağlama ücreti; O₂ Home M DSL/Kabel/LTE/5G 39,99 € ve 49,99 € bağlantı bedeli. Bunlar tarihli liste fiyatlarıdır; promosyon/kişisel teklif değildir. FTTH fiyat ve ek inşaat bedeli ayrıca ayrıştırıldı.
+- **Sınır:** Adres bazlı uygunluk/gerçek hız iddiası yok; sağlayıcıların teknolojiye göre değişen ürünleri eşdeğer gibi sıralanmadı. Harcama/hosting/domain yok.
+- **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı mevcut değil. PR doküman taslağıdır; Muse doğrulaması ve CI çözümü olmadan merge edilmemeli.
+
+## 2026-12-31 — GPT elektrik faturası rehberi taslağı
+- **Branch:** gpt/2026-12-31-elektrik-faturasi-rehberi
+- **İçerik:** docs/rehberler/elektrik-faturasi-nasil-okunur.md
+- **Durum:** Muse kaynak ve editoryal doğrulaması bekliyor.
+- **Kanıt:** Bundesnetzagentur Rechnungen / Preise und Abschläge, Verbraucherzentrale Strom/Gas-Rechnung ve EnWG §§40, 40b birincil/resmi metinleri kontrol edildi.
+- **Kapsam:** Arbeitspreis, Grundpreis, kWh/Zählerstand, tahmini tüketim, Abschlag, Nachzahlung/Guthaben, bonus, fiyat değişikliği ve hata itiraz kontrolü.
+- **Fiyatlar:** Güncel tarife rakamı eklenmedi; bu içerik fatura okuma rehberidir. Formül ve açıkça temsili matematik örneği kullanıldı; uydurma tarife fiyatı yok.
+- **Sınır:** Hukuki/ödeme kararı tavsiyesi verilmedi; gecikme/itirazda somut durum için tüketici danışmanlığına yönlendirildi.
+- **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı mevcut değil. PR taslak içeriktir; Muse incelemesi ve CI çözümü olmadan merge edilmemeli.
+
+## 2026-12-31 — GPT rakip analizi
+- **Branch:** gpt/2026-12-31-rakip-analizi
+- **Rapor:** docs/arastirma/rakip-analizi-almanya-turkce-tarife-rehberleri.md
+- **Durum:** Muse bağımsız doğrulaması bekliyor.
+- **Kanıt:** Tarefe, DSL-Energie, BIELENET, Strom-Freund, Paragotr, BizimSIM, Verivox ve Verbraucherzentrale kamuya açık sayfaları 31.12.2026 tarihinde incelendi.
+- **Bulgular:** Rakipler çok dilli satış/danışmanlık, dikey karşılaştırma ve Almanca ulusal portal modellerine ayrılıyor. Önerilen konumlandırma: “önce anla, sonra karşılaştır”; Türkçe fatura/sözleşme eğitimi, tarihli kaynaklar, metodoloji ve komisyon bağımsız sıralama.
+- **Sınırlama:** Tarefe ve Strom-Freund sayfalarının tam içeriği araçla açılamadı; dizin özetiyle sınırlı bulgular işaretlendi. Teknik SEO/trafik/dönüşüm ölçülmedi; rakip iddiaları bağımsız gerçek olarak sunulmadı.
+- **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı mevcut değil. PR doküman/araştırma; Muse doğrulaması ve CI çözümü olmadan merge edilmemeli.
+
+## 2026-12-31 — GPT site yapısı ve SEO spec
+- **Branch:** gpt/2026-12-31-seo-site-yapisi-spec
+- **Spec:** docs/specs/site-yapisi-seo-spec.md
+- **Durum:** kullanıcı/Muse onayı bekliyor; uygulama başlamadı.
+- **Kapsam:** kategori ağacı, URL envanteri, iç bağlantı grafiği, title/meta, canonical, robots/sitemap, structured data, fiyat/affiliate veri politikası, YMYL güven ve kabul kriterleri.
+- **Kaynak:** Google Search Central SEO Starter Guide, Search Essentials ve Spam Policies (31.12.2026 kontrolü).
+- **Karar:** domain/hosting/stack belirlenmedi; placeholder domain yalnız örnek. Domain, ücretli araç veya harcama onayı verilmedi.
+- **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı mevcut değil. Bu spec PR'ı Muse doğrulaması ve CI çözümü olmadan merge edilmemeli.
+
+## 2026-12-31 — GPT tasarım sistemi spec
+- **Branch:** gpt/2026-12-31-tasarim-sistemi-spec
+- **Spec:** docs/specs/tasarim-sistemi-spec.md
+- **Durum:** kullanıcı/Muse onayı bekliyor; uygulama ayrı PR olacak.
+- **Kapsam:** renk tokenları/kontrast, tipografi, spacing/grid, kart/buton/tablo/form/kaynak bileşenleri, mobil/desktop, WCAG 2.2 AA ve kabul kriterleri.
+- **Kanıt:** temel renk çiftleri kontrast hesaplaması yapıldı (ink/white ~14.62:1; primary/white ~4.81:1; accent/white ~5.47:1; muted/white ~6.24:1).
+- **Sınır:** framework/stack, domain, hosting ve ücretli tasarım aracı seçilmedi. Ana sayfa/hesaplayıcı kodu değiştirilmedi.
+- **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı mevcut değil. Muse spec doğrulaması ve CI çözümü olmadan merge edilmemeli.
+
+## 2026-12-31 — GPT ana sayfa zenginleştirme prototipi
+- **Branch:** gpt/2026-12-31-ana-sayfa-zenginlestirme
+- **Uygulama:** index.html
+- **Durum:** Muse görsel/teknik incelemesi bekliyor; canlı yayın değil.
+- **İçerik:** Hero, 3 kategori kartı (internet/elektrik/para transferi), 3 hesaplayıcı girişi (hazırlanıyor durumu), güven/kaynak paneli, mobil menü ve footer.
+- **Tasarım:** Önceki tasarım sistemi spec tokenları kullanıldı; sistem fontları, responsive CSS, semantik HTML, skip link, focus görünürlüğü, reduced-motion ve mobil tek kolon.
+- **Kanıt:** Harici font/analytics/affiliate script yok; kaynak bağlantıları Bundesnetzagentur, Verbraucherzentrale ve Google Search Central. Meta robots noindex,nofollow eklendi; canonical/domain belirlenmedi.
+- **Sınır:** Hesaplayıcılar çalışır durumda değil ve açıkça hazırlanıyor etiketi taşıyor. Impressum/Datenschutz tamamlanmadan canlı yayına alınmamalı. Domain/hosting/harcama yok.
+- **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı mevcut değil. PR doküman+statik prototip; Muse incelemesi ve CI çözümü olmadan merge edilmemeli.
+
+## 2026-12-31 — GPT hesaplayıcılar (elektrik, DSL hız, para transferi)
+- **Branch:** gpt/2026-12-31-hesaplayicilar
+- **Metodoloji/spec:** docs/specs/hesaplayicilar-metodoloji.md
+- **Uygulama:** hesaplayicilar/index.html
+- **Durum:** Muse teknik/formül ve mobil doğrulaması bekliyor.
+- **Elektrik:** kWh × ct/kWh + yıllık Grundpreis; 12 aylık Abschlag ile tahmini fark. Fiyatlar kullanıcı girdisi, tarife API'si yok.
+- **DSL:** Netflix FHD 5 / UHD 15 Mbit/s; Zoom grup 720p 2,6/1,8 ve 1080p 3,8/3,0 Mbit/s download/upload. %25 kapasite payı açıkça varsayım ve değiştirilebilir. Kaynaklar Netflix Help Center ve Zoom Support (31.12.2026).
+- **Transfer:** Kullanıcı toplam EUR bütçesi, transfer/ek ücret ve teklif kuru girer; net tutar × kur ile alıcı TRY hesaplanır ve alıcı tutarına göre sıralanır. Canlı kur/API veya sağlayıcı önerisi yok.
+- **Kanıt:** Metodolojiye test vektörleri eklendi; matematik sonucu doğrulandı: 2 FHD + 1 UHD + 1 Zoom 720p, %25 pay = 34,5 Mbit/s download / 2,25 Mbit/s upload; elektrik 2.000 kWh × 30 ct + 120 €/yıl = 720 €/yıl; 100 €/ay avansla 480 € tahmini Guthaben.
+- **Gizlilik:** Tamamen client-side; network request, localStorage, cookie veya backend yok. noindex/nofollow.
+- **Sınır:** Tarayıcı/device QA ve CI çalıştırılmadı; repoda workflow yok. Ana sayfadaki hesaplayıcı kartları şu an “hazırlanıyor” gösteriyor; ana sayfa PR #8 Muse merge sonrası ayrı entegrasyon güncellemesi gerektirir.
+- **CI:** Yeşil CI kanıtı mevcut değil. PR Muse kod/formül ve mobil incelemesi olmadan merge edilmemeli.
+
+## 2026-12-31 — GPT tarife karşılaştırma tablosu bileşeni
+- **Branch:** gpt/2026-12-31-karsilastirma-tablosu
+- **Spec:** docs/specs/karsilastirma-tablosu-spec.md
+- **Bileşen:** components/tariff-comparison.js (vanilla custom element)
+- **Ön izleme:** karsilastirma/index.html
+- **Durum:** Muse teknik, erişilebilirlik ve mobil doğrulaması bekliyor.
+- **Özellikler:** sağlayıcı/teknoloji arama, teknoloji filtresi, normal aylık fiyat üst sınırı, sağlayıcı/fiyat/hız/süre sıralaması; normal ve promosyon fiyatını ayrı gösterme; kurulum ücreti, süre, adres uygunluğu, kaynak tarihi ve resmi kaynak linki.
+- **Werbung:** affiliateUrl yalnız HTTPS; affiliateUrl varsa sponsored=true zorunlu; görünür Werbung etiketi ve rel="sponsored nofollow noopener noreferrer".
+- **Veri kalitesi:** kaynak URL HTTPS ve sourceDate zorunlu; geçersiz satırlar reddedilir. Gerçek teklif verisi eklenmedi; boş durumda uydurma fiyat/sağlayıcı gösterilmiyor.
+- **Gizlilik:** üçüncü taraf kütüphane/API yok; sayfa noindex,nofollow; veri kullanıcıdan toplanmıyor.
+- **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı mevcut değil. Browser/device QA ve test runner yok; PR Muse doğrulaması olmadan merge edilmemeli.
+
+## 2026-12-31 — GPT görsel dil ve ikon seti
+- **Branch:** gpt/2026-12-31-gorsel-dil
+- **Spec:** docs/specs/gorsel-dil-spec.md
+- **Asset:** assets/icons.svg
+- **Durum:** Muse görsel/teknik incelemesi bekliyor.
+- **Kapsam:** özgün 6 ikon (internet, elektrik, transfer, hesaplayıcı, kaynak doğrulama, boş arama), çizgi/ölçek/renk kuralları, illüstrasyon yönü ve 6 boş durum metin/aksiyon örneği.
+- **Tasarım:** 24×24 viewBox, stroke-only, 1.8px, round cap/join, currentColor; stok fotoğraf/harici ikon paketi/ücretli varlık yok.
+- **Sınır:** İkonlar mevcut ana sayfaya henüz bağlanmadı; PR #8'in Muse merge ve görsel kontrolünden sonra ayrı entegrasyon değişikliği gerekir. Boş durum metinleri spec düzeyinde; gerçek sayfalara uygulanması ilgili bileşen PR'larında.
+- **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı mevcut değil. SVG/erişilebilirlik/browser QA Muse doğrulaması bekliyor; merge edilmemeli.
+
+## 2026-12-31 — Birleşik taşıma kaydı
+- PR #2, #3, #4, #5, #6, #8, #9, #13 ve #14 içerikleri, ortak ILETISIM.md çakışması giderilerek tek birleşik PR ile main'e taşındı.
+- İçerik dosyaları özgün PR blob'larıyla birebir aynıdır; yukarıdaki görev kayıtlarının tamamı korunmuştur.
+- Repoda CI workflow'u bulunmadığından yeşil CI kanıtı yoktur; bu kayıt canlı yayın onayı değildir.

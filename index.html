@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Almanya'daki elektrik, internet ve para transferi sözleşmelerini Türkçe anlayın. Kaynaklı rehberler ve şeffaf hesaplama araçları.">
+  <title>Tarif Rehberi — Almanya'daki sözleşmeleri Türkçe anlayın</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #142B3A;
+      --primary: #087E8B;
+      --primary-hover: #06636D;
+      --accent: #9A5A00;
+      --bg: #F7F9FA;
+      --surface: #FFFFFF;
+      --muted: #4B6472;
+      --border: #DCE5E9;
+      --success: #176B45;
+      --radius: 14px;
+      --shadow: 0 8px 26px rgba(20,43,58,.07);
+      --content: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--bg);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    a { color: var(--primary); text-underline-offset: .18em; }
+    a:hover { color: var(--primary-hover); }
+    a:focus-visible, button:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 5px;
+    }
+    .skip-link {
+      position: absolute; left: 1rem; top: -5rem; z-index: 20;
+      background: var(--surface); padding: .75rem 1rem; border-radius: 8px;
+    }
+    .skip-link:focus { top: 1rem; }
+    .wrap { width: min(calc(100% - 40px), var(--content)); margin-inline: auto; }
+    .site-header {
+      background: rgba(255,255,255,.96);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-row {
+      min-height: 76px; display: flex; align-items: center;
+      justify-content: space-between; gap: 1.5rem;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: .65rem;
+      color: var(--ink); text-decoration: none; font-weight: 800;
+      font-size: 1.15rem; letter-spacing: -.025em;
+    }
+    .brand-mark {
+      display: grid; place-items: center; width: 38px; height: 38px;
+      border-radius: 11px; background: var(--primary); color: white;
+      font-size: 1.05rem; font-weight: 800;
+    }
+    .desktop-nav { display: flex; gap: 1.35rem; align-items: center; }
+    .desktop-nav a { color: var(--ink); text-decoration: none; font-weight: 650; font-size: .94rem; }
+    .desktop-nav a:hover { color: var(--primary); }
+    .mobile-nav { display: none; }
+    .hero {
+      padding: clamp(3.2rem, 7vw, 6rem) 0 3rem;
+      background:
+        radial-gradient(ellipse at 86% 20%, rgba(8,126,139,.10), transparent 32%),
+        linear-gradient(180deg, #FFFFFF 0%, #F7F9FA 100%);
+    }
+    .hero-grid { display: grid; grid-template-columns: minmax(0,1.3fr) minmax(250px,.7fr); gap: 3rem; align-items: center; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: .45rem;
+      color: var(--primary); font-weight: 800; font-size: .82rem;
+      letter-spacing: .07em; text-transform: uppercase;
+    }
+    h1 { margin: .8rem 0 1rem; max-width: 760px; font-size: clamp(2.1rem, 5vw, 3.65rem); line-height: 1.08; letter-spacing: -.045em; }
+    .hero-copy { max-width: 650px; color: var(--muted); font-size: clamp(1.05rem, 1.7vw, 1.2rem); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+    .button {
+      display: inline-flex; justify-content: center; align-items: center;
+      min-height: 48px; padding: .72rem 1.1rem; border-radius: 9px;
+      font-weight: 750; text-decoration: none; border: 1px solid transparent;
+    }
+    .button-primary { background: var(--primary); color: white; }
+    .button-primary:hover { background: var(--primary-hover); color: white; }
+    .button-secondary { background: white; color: var(--ink); border-color: var(--border); }
+    .hero-note {
+      background: white; border: 1px solid var(--border); border-radius: 18px;
+      padding: 1.4rem; box-shadow: var(--shadow);
+    }
+    .hero-note h2 { margin: 0 0 .65rem; font-size: 1.05rem; }
+    .hero-note p { color: var(--muted); margin: 0; font-size: .94rem; }
+    .note-points { display: grid; gap: .8rem; margin-top: 1.1rem; }
+    .note-point { display: flex; gap: .7rem; align-items: flex-start; font-size: .92rem; font-weight: 650; }
+    .check { color: var(--success); font-weight: 900; }
+    .trust-strip { border-block: 1px solid var(--border); background: white; }
+    .trust-row { display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem; padding: 1.15rem 0; }
+    .trust-item { display: flex; gap: .65rem; align-items: center; color: var(--muted); font-size: .91rem; }
+    .trust-item strong { color: var(--ink); display: block; }
+    section.content-section { padding: 3.5rem 0; }
+    .section-heading { max-width: 720px; margin-bottom: 1.5rem; }
+    .section-heading h2 { font-size: clamp(1.65rem,3vw,2.2rem); line-height: 1.2; letter-spacing: -.03em; margin: 0 0 .55rem; }
+    .section-heading p { color: var(--muted); margin: 0; }
+    .category-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem; }
+    .category-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.35rem; box-shadow: var(--shadow);
+      display: flex; flex-direction: column; min-height: 245px;
+    }
+    .category-icon {
+      width: 46px; height: 46px; border-radius: 12px;
+      display: grid; place-items: center; background: #E8F4F5;
+      color: var(--primary); font-weight: 900; font-size: 1.25rem;
+    }
+    .category-card h3 { font-size: 1.2rem; margin: 1rem 0 .45rem; }
+    .category-card p { color: var(--muted); margin: 0 0 1.2rem; font-size: .95rem; }
+    .text-link { margin-top: auto; font-weight: 800; text-decoration: none; }
+    .tools-section { background: #EDF3F5; border-block: 1px solid var(--border); }
+    .tool-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem; }
+    .tool-card {
+      background: white; border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 1.25rem; display: flex; flex-direction: column; gap: .55rem;
+    }
+    .tool-card h3 { margin: 0; font-size: 1.08rem; }
+    .tool-card p { margin: 0; color: var(--muted); font-size: .92rem; }
+    .status {
+      align-self: flex-start; display: inline-flex; border-radius: 999px;
+      background: #F3F0E9; color: #68460F; padding: .2rem .6rem;
+      font-size: .76rem; font-weight: 800;
+    }
+    .trust-panel {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;
+      background: var(--ink); color: white; border-radius: 18px; padding: 2rem;
+    }
+    .trust-panel h2 { margin: 0 0 .7rem; font-size: 1.55rem; }
+    .trust-panel p { margin: 0; color: #D5E1E6; }
+    .trust-links { display: grid; gap: .65rem; align-content: center; }
+    .trust-links a { color: white; font-weight: 700; }
+    .sources { margin-top: 1.2rem; color: var(--muted); font-size: .9rem; }
+    .sources a { margin-right: .8rem; }
+    .site-footer { margin-top: 2rem; border-top: 1px solid var(--border); background: white; }
+    .footer-row { padding: 1.5rem 0; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; color: var(--muted); font-size: .88rem; }
+    .footer-row strong { color: var(--ink); }
+    @media (max-width: 760px) {
+      .wrap { width: min(calc(100% - 32px), var(--content)); }
+      .header-row { min-height: 68px; }
+      .desktop-nav { display: none; }
+      .mobile-nav { display: block; position: relative; }
+      .mobile-nav summary { list-style: none; cursor: pointer; min-width: 44px; min-height: 44px; display: grid; place-items: center; border: 1px solid var(--border); border-radius: 8px; font-weight: 800; }
+      .mobile-nav summary::-webkit-details-marker { display: none; }
+      .mobile-nav nav { position: absolute; right: 0; top: calc(100% + 8px); z-index: 10; min-width: 210px; padding: .6rem; background: white; border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow); display: grid; gap: .15rem; }
+      .mobile-nav nav a { padding: .65rem; color: var(--ink); text-decoration: none; border-radius: 7px; }
+      .mobile-nav nav a:hover { background: var(--bg); }
+      .hero { padding: 2.8rem 0 2.2rem; }
+      .hero-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+      .hero-note { max-width: none; }
+      .trust-row { grid-template-columns: 1fr; gap: .7rem; }
+      section.content-section { padding: 2.7rem 0; }
+      .category-grid, .tool-grid { grid-template-columns: 1fr; }
+      .category-card { min-height: 0; }
+      .trust-panel { grid-template-columns: 1fr; padding: 1.4rem; gap: 1.2rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ana içeriğe geç</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#" aria-label="Tarif Rehberi ana sayfa">
+        <span class="brand-mark" aria-hidden="true">TR</span>
+        <span>Tarif Rehberi</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Ana menü">
+        <a href="#internet">İnternet</a>
+        <a href="#elektrik">Elektrik</a>
+        <a href="#para-transferi">Para transferi</a>
+        <a href="#araclar">Hesaplayıcılar</a>
+        <a href="#guven">Nasıl çalışıyoruz?</a>
+      </nav>
+      <details class="mobile-nav">
+        <summary aria-label="Menüyü aç">Menü</summary>
+        <nav aria-label="Mobil menü">
+          <a href="#internet">İnternet</a>
+          <a href="#elektrik">Elektrik</a>
+          <a href="#para-transferi">Para transferi</a>
+          <a href="#araclar">Hesaplayıcılar</a>
+          <a href="#guven">Nasıl çalışıyoruz?</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Almanya'da yaşayanlar için Türkçe rehber</span>
+          <h1>Faturanızı anlayın. Sözleşmenizi bilinçle seçin.</h1>
+          <p class="hero-copy">Elektrik, internet ve Türkiye'ye para gönderme konularını sade Türkçeyle açıklıyoruz. Fiyatları kaynağı ve tarihiyle gösteriyor, karar vermeden önce nelere bakmanız gerektiğini anlatıyoruz.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#konular">Rehberleri keşfet</a>
+            <a class="button button-secondary" href="#araclar">Hesaplayıcıları gör</a>
+          </div>
+        </div>
+        <aside class="hero-note" aria-label="Tarif Rehberi ilkeleri">
+          <h2>Önce bilgi, sonra karşılaştırma</h2>
+          <p>Amacımız sizi aceleyle sözleşme imzalamaya yönlendirmek değil; koşulları anlayarak karar vermenize yardımcı olmak.</p>
+          <div class="note-points">
+            <div class="note-point"><span class="check" aria-hidden="true">✓</span><span>Kaynaklı ve tarihli bilgiler</span></div>
+            <div class="note-point"><span class="check" aria-hidden="true">✓</span><span>Normal fiyat ve kampanya ayrımı</span></div>
+            <div class="note-point"><span class="check" aria-hidden="true">✓</span><span>Reklam ve affiliate bağlantılarında açık etiket</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="trust-strip" aria-label="Editoryal ilkeler">
+      <div class="wrap trust-row">
+        <div class="trust-item"><span aria-hidden="true">◎</span><span><strong>Kaynağı görün</strong>Her fiyatın dayanağı olmalı</span></div>
+        <div class="trust-item"><span aria-hidden="true">◷</span><span><strong>Tarihi kontrol edin</strong>Değişebilen bilgi güncellenir</span></div>
+        <div class="trust-item"><span aria-hidden="true">◇</span><span><strong>Kararı siz verin</strong>Komisyon sıralamayı belirlemez</span></div>
+      </div>
+    </div>
+
+    <section class="content-section" id="konular">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2>Hangi konuda yardıma ihtiyacınız var?</h2>
+          <p>Almanya'daki sözleşme ve faturalar için pratik açıklamalar, kontrol listeleri ve resmi kaynaklar.</p>
+        </div>
+        <div class="category-grid">
+          <article class="category-card" id="internet">
+            <div class="category-icon" aria-hidden="true">↗</div>
+            <h3>İnternet ve DSL</h3>
+            <p>DSL, VDSL, Glasfaser ve Kabel farklarını; hız, router, sözleşme süresi ve toplam maliyeti anlayın.</p>
+            <a class="text-link" href="#internet-rehberi">İnternet rehberinin özeti <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="category-card" id="elektrik">
+            <div class="category-icon" aria-hidden="true">ϟ</div>
+            <h3>Elektrik ve faturalar</h3>
+            <p>Arbeitspreis, Grundpreis, kWh, Abschlag ve Nachzahlung kalemlerini faturanız üzerinde tanıyın.</p>
+            <a class="text-link" href="#elektrik-rehberi">Elektrik rehberinin özeti <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="category-card" id="para-transferi">
+            <div class="category-icon" aria-hidden="true">€↔₺</div>
+            <h3>Türkiye'ye para gönderme</h3>
+            <p>Yalnız transfer ücretine değil, kur farkı ve tüm masraflardan sonra alıcıya ulaşan tutara bakın.</p>
+            <a class="text-link" href="#transfer-rehberi">Transfer rehberinin özeti <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="internet-rehberi" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2>İnternet tarifesinde yalnız aylık ücrete bakmayın</h2>
+          <p>İndirim süresi, sonraki normal fiyat, router, bağlantı bedeli, upload ve minimum sözleşme süresi birlikte değerlendirilmelidir.</p>
+          <a class="text-link" href="https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Vertrag/start.html" target="_blank" rel="noopener noreferrer">Bundesnetzagentur sözleşme rehberi <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="content-section" id="elektrik-rehberi" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2>Elektrik faturasında üç temel kalem</h2>
+          <p>kWh tüketimi, Arbeitspreis ve Grundpreis toplam maliyeti oluşturur. Ödediğiniz Abschläge bu tutardan düşülür; sonuç Nachzahlung veya Guthaben olabilir.</p>
+          <a class="text-link" href="https://www.bundesnetzagentur.de/DE/Vportal/Energie/RechnungenSperrungen/start.html" target="_blank" rel="noopener noreferrer">Bundesnetzagentur fatura açıklaması <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="content-section" id="transfer-rehberi" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2>Para transferinde alıcıya geçen tutarı karşılaştırın</h2>
+          <p>Görünen transfer ücreti toplam maliyetin tamamı değildir. Döviz kuru, kur marjı, ödeme yöntemi ve alıcıya teslim şekli sonucu değiştirir.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section tools-section" id="araclar">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2>Hesaplayıcılar</h2>
+          <p>Hesaplama araçları hazırlanıyor. Formüller, veri kaynakları ve varsayımlar araçlarla birlikte yayımlanacak.</p>
+        </div>
+        <div class="tool-grid">
+          <article class="tool-card">
+            <span class="status">Hazırlanıyor</span>
+            <h3>Elektrik maliyeti</h3>
+            <p>Yıllık kWh, Arbeitspreis ve Grundpreis ile tahmini maliyeti hesaplama.</p>
+          </article>
+          <article class="tool-card">
+            <span class="status">Hazırlanıyor</span>
+            <h3>DSL hız ihtiyacı</h3>
+            <p>Kişi sayısı, cihazlar ve eşzamanlı kullanıma göre başlangıç hız aralığı.</p>
+          </article>
+          <article class="tool-card">
+            <span class="status">Hazırlanıyor</span>
+            <h3>Para transferi maliyeti</h3>
+            <p>Ücret ve kur bilgileriyle alıcıya geçecek tutarı karşılaştırma.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="guven">
+      <div class="wrap">
+        <div class="trust-panel">
+          <div>
+            <h2>Bilginin kaynağını saklamıyoruz.</h2>
+            <p>Fiyat ve sözleşme koşulları değişebilir. Bu yüzden kaynağı, kontrol tarihini ve kampanya koşullarını birlikte göstereceğiz. Reklam/affiliate bağlantıları editoryal içerikten açıkça ayrılacak.</p>
+          </div>
+          <div class="trust-links">
+            <a href="https://www.bundesnetzagentur.de/" target="_blank" rel="noopener noreferrer">Bundesnetzagentur <span aria-hidden="true">↗</span></a>
+            <a href="https://www.verbraucherzentrale.de/" target="_blank" rel="noopener noreferrer">Verbraucherzentrale <span aria-hidden="true">↗</span></a>
+            <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank" rel="noopener noreferrer">Kaynaklı ve faydalı içerik ilkeleri <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <p class="sources">Bu sayfa bir ön izleme/prototiptir. Henüz canlı tarife teklifi, fiyat karşılaştırması veya hesaplama sonucu sunmaz.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span><strong>Tarif Rehberi</strong> · Almanya'daki sözleşmeleri Türkçe anlayın.</span>
+      <span>© 2026 Tarif Rehberi · Yayına açılmadan önce Impressum ve Datenschutz sayfaları tamamlanmalıdır.</span>
+    </div>
+  </footer>
+</body>
+</html>
