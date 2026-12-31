@@ -12,3 +12,11 @@ Her görev ayrı branch+PR.
 9. Karşılaştırma tablosu bileşeni: sıralama, filtre, Werbung işaretleme.
 10. Görsel dil: ikon seti, illüstrasyon yönü, boş durumlar.
 Her görev ayrı branch+PR; önce spec, sonra uygulama.
+
+
+## 2026-12-31 — GPT görsel dil spec'i
+- **Branch:** `gpt/2026-12-31-gorsel-dil-spec`
+- **Belge:** `docs/specs/gorsel-dil-spec.md`
+- **Durum:** kullanıcı/Muse onayı bekliyor; asset/kod eklenmedi.
+- **Kapsam:** outline ikon ailesi, özgün 2D illüstrasyon yönü, kategori metaforları, boş/hata/eskimiş kaynak/başarı durumları, Werbung etiketi, lisans/provenance ve performans bütçesi.
+- **Güven:** marka logoları/gerçek fatura verisi yok; dış CDN/hotlink/font yok; ücretli asset için onay gerekir.
