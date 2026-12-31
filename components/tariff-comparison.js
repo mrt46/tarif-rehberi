@@ -98,7 +98,7 @@ class TariffComparison extends HTMLElement {
     style.textContent = `
       :host{display:block;color:#142B3A;font:inherit}
       *{box-sizing:border-box}
-      .filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin:0 0 1rem}
+      .filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;margin:0 0 1rem}
       label{display:block;font-size:.88rem;font-weight:700;margin-bottom:.25rem}
       input,select{width:100%;min-height:44px;padding:.55rem .65rem;border:1px solid #9AABB4;border-radius:8px;background:#fff;color:#142B3A;font:inherit}
       input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #9A5A00;outline-offset:2px}
@@ -143,6 +143,15 @@ class TariffComparison extends HTMLElement {
       technology.append(option);
     });
     technologyWrap.append(technologyLabel, technology);
+    const priceWrap = document.createElement("div");
+    const priceLabel = document.createElement("label");
+    priceLabel.textContent = "Normal fiyat üst sınırı (€)";
+    const maxPrice = document.createElement("input");
+    maxPrice.type = "number";
+    maxPrice.min = "0";
+    maxPrice.step = "any";
+    maxPrice.inputMode = "decimal";
+    priceWrap.append(priceLabel,maxPrice);
     const sortWrap = document.createElement("div");
     const sortLabel = document.createElement("label");
     sortLabel.textContent = "Sırala";
@@ -155,7 +164,7 @@ class TariffComparison extends HTMLElement {
       sort.append(option);
     });
     sortWrap.append(sortLabel, sort);
-    filters.append(searchWrap, technologyWrap, sortWrap);
+    filters.append(searchWrap, technologyWrap, priceWrap, sortWrap);
 
     const status = document.createElement("p");
     status.className = "status";
@@ -166,7 +175,7 @@ class TariffComparison extends HTMLElement {
     const table = document.createElement("table");
     const thead = document.createElement("thead");
     const header = document.createElement("tr");
-    ["Sağlayıcı","Teknoloji","Download / Upload","Normal fiyat","Kampanya","Kurulum","Minimum süre","Kaynak tarihi","Bağlantı"].forEach(label => {
+    ["Sağlayıcı","Teknoloji","Download / Upload","Normal fiyat","Kampanya","Kurulum","Minimum süre","Uygunluk","Kaynak tarihi","Bağlantı"].forEach(label => {
       const th = document.createElement("th");
       th.scope = "col";
       th.textContent = label;
@@ -185,10 +194,12 @@ class TariffComparison extends HTMLElement {
     const update = () => {
       const term = search.value.trim().toLocaleLowerCase("tr");
       const tech = technology.value;
+      const maxPriceValue = maxPrice.value.trim() === "" ? null : Number(maxPrice.value);
       const sortKey = sort.value;
       const filtered = this._offers.filter(item => {
         const matchesText = (item.provider + " " + item.technology).toLocaleLowerCase("tr").includes(term);
-        return matchesText && (!tech || item.technology === tech);
+        const matchesPrice = maxPriceValue === null || (Number.isFinite(maxPriceValue) && item.monthlyPrice <= maxPriceValue);
+        return matchesText && (!tech || item.technology === tech) && matchesPrice;
       });
       filtered.sort((a,b) => {
         if (sortKey === "provider") return a.provider.localeCompare(b.provider,"tr");
@@ -217,6 +228,7 @@ class TariffComparison extends HTMLElement {
         this.cell(row,item.promoMonthlyPrice === null || item.promoMonthlyPrice === undefined ? "—" : this.money(item.promoMonthlyPrice) + " · " + item.promoMonths + " ay");
         this.cell(row,this.money(item.setupFee));
         this.cell(row,item.contractMonths + " ay");
+        this.cell(row,item.available === true ? "Adres için doğrulandı" : item.available === false ? "Bu adreste yok" : "Adres kontrolü gerekli");
         this.cell(row,item.sourceDate);
         const linkCell = document.createElement("td");
         if (item.affiliateUrl) this.link(linkCell,item.affiliateUrl,"Teklifi gör","sponsored nofollow noopener noreferrer");
@@ -237,6 +249,7 @@ class TariffComparison extends HTMLElement {
     search.addEventListener("input",update);
     technology.addEventListener("change",update);
     sort.addEventListener("change",update);
+    maxPrice.addEventListener("input",update);
     update();
   }
 }
