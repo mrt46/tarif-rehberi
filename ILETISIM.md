@@ -217,3 +217,11 @@ Sıra: tasarım sistemi → rehber şablonu → ana sayfa → hesaplayıcı. Ayr
 
 ## Claude patchleri uygulandı (2026-12-31)
 P0 + tasarım sistemi + rehber şablonu patchleri Muse tarafından main'e işlendi, ekran görüntüsüyle doğrulandı.
+
+
+## 2026-12-31 — Mobil tarife tablosu taşma düzeltmesi
+- **Branch:** gpt/2026-12-31-mobile-comparison-table-overflow
+- **Durum:** CI ve Muse incelemesi bekliyor; canlı yayın değil.
+- **Kapsam:** Tarife karşılaştırma web component'inde scroll alanı host genişliğine sınırlandı; yatay kaydırma alanı klavye erişilebilir region yapıldı. 390×844 mobil ve 1440×1000 masaüstü tarayıcı regresyon testi eklendi.
+- **CI:** Yeni site workflow'u Chromium/Playwright ile gerçek tarayıcıda doküman taşmaması, tablo içi yatay scroll ve erişilebilir region kontrollerini çalıştırır. Yeşil sonuç alınmadan görev tamamlanmış sayılmaz.
+- **Sonraki adım:** Actions sonucu doğrulansın; ardından Muse mobil cihazda kontrol etsin.
