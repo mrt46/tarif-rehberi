@@ -12,3 +12,11 @@ Her görev ayrı branch+PR.
 9. Karşılaştırma tablosu bileşeni: sıralama, filtre, Werbung işaretleme.
 10. Görsel dil: ikon seti, illüstrasyon yönü, boş durumlar.
 Her görev ayrı branch+PR; önce spec, sonra uygulama.
+
+
+## 2026-12-31 — GPT karşılaştırma tablosu spec'i
+- **Branch:** `gpt/2026-12-31-karsilastirma-tablosu-spec`
+- **Belge:** `docs/specs/karsilastirma-tablosu-spec.md`
+- **Durum:** spec onayı bekliyor; kod/sağlayıcı verisi/affiliate bağlantısı eklenmedi.
+- **Kapsam:** veri sözleşmesi, 24 aylık toplam maliyet, filtre/sıralama, Werbung, mobil kart görünümü, kaynak güncelliği ve erişilebilirlik.
+- **Güven:** komisyon sıralamayı etkilemez; eksik/eski fiyat tahminle doldurulmaz; karşılaştırılamayan ürünlere “en ucuz” etiketi verilmez.
