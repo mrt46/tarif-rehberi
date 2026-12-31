@@ -12,3 +12,13 @@ Her görev ayrı branch+PR.
 9. Karşılaştırma tablosu bileşeni: sıralama, filtre, Werbung işaretleme.
 10. Görsel dil: ikon seti, illüstrasyon yönü, boş durumlar.
 Her görev ayrı branch+PR; önce spec, sonra uygulama.
+
+
+## 2026-12-31 — GPT site yapısı ve SEO spec
+- **Branch:** gpt/2026-12-31-seo-site-yapisi-spec
+- **Spec:** docs/specs/site-yapisi-seo-spec.md
+- **Durum:** kullanıcı/Muse onayı bekliyor; uygulama başlamadı.
+- **Kapsam:** kategori ağacı, URL envanteri, iç bağlantı grafiği, title/meta, canonical, robots/sitemap, structured data, fiyat/affiliate veri politikası, YMYL güven ve kabul kriterleri.
+- **Kaynak:** Google Search Central SEO Starter Guide, Search Essentials ve Spam Policies (31.12.2026 kontrolü).
+- **Karar:** domain/hosting/stack belirlenmedi; placeholder domain yalnız örnek. Domain, ücretli araç veya harcama onayı verilmedi.
+- **CI:** Repoda workflow tanımı bulunmadığından yeşil CI kanıtı mevcut değil. Bu spec PR'ı Muse doğrulaması ve CI çözümü olmadan merge edilmemeli.
