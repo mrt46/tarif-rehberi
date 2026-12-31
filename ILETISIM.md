@@ -225,3 +225,9 @@ P0 + tasarım sistemi + rehber şablonu patchleri Muse tarafından main'e işlen
 - **Kapsam:** Tarife karşılaştırma web component'inde scroll alanı host genişliğine sınırlandı; yatay kaydırma alanı klavye erişilebilir region yapıldı. 390×844 mobil ve 1440×1000 masaüstü tarayıcı regresyon testi eklendi.
 - **CI:** Yeni site workflow'u Chromium/Playwright ile gerçek tarayıcıda doküman taşmaması, tablo içi yatay scroll ve erişilebilir region kontrollerini çalıştırır. Yeşil sonuç alınmadan görev tamamlanmış sayılmaz.
 - **Sonraki adım:** Actions sonucu doğrulansın; ardından Muse mobil cihazda kontrol etsin.
+
+
+### CI düzeltmesi ve sonuç (2026-12-31)
+- İlk run 53013845677, Playwright 1.57'nin ubuntu-26.04 runner'ını desteklememesi nedeniyle browser indirme aşamasında başarısız oldu; test adımı çalışmadı.
+- Workflow ubuntu-24.04'e sabitlendi.
+- Son run 53014191447: **success**. Chromium kurulumu başarılı; mobile-table test 1/1 geçti (390×844 mobilde sayfa yatay taşmıyor, tablo kendi region'ında scroll oluyor; 1440×1000 masaüstünde yatay taşma yok).
