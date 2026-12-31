@@ -1,0 +1,11 @@
+/* Tarif Rehberi temel stiller: docs/specs/tasarim-sistemi-spec.md */
+:root{color-scheme:light;--ink:#142B3A;--primary:#087E8B;--primary-hover:#06636D;--accent:#9A5A00;--bg:#F7F9FA;--surface:#fff;--muted:#4B6472;--border:#DCE5E9;--success:#176B45;--ok:#176B45;--danger:#A12B2B;--radius:12px;--shadow:0 8px 26px rgba(20,43,58,.07);--content:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--primary);text-underline-offset:.18em}
+a:hover{color:var(--primary-hover)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.skip-link{position:absolute;left:1rem;top:-5rem;z-index:20;background:var(--surface);padding:.75rem 1rem;border-radius:8px}
+.skip-link:focus{top:1rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}

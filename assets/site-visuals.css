@@ -37,3 +37,15 @@ section.content-section:nth-of-type(even){background:linear-gradient(180deg,rgba
 .trust-symbol{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:10px;background:#E3F0F0;color:#087E8B;font-weight:900}
 @media(max-width:800px){.guide-layout{grid-template-columns:1fr}.related-guides{position:static}.guide-cards{grid-template-columns:1fr}.toc ul{columns:1}.category-card{min-height:0}}
 @media(prefers-reduced-motion:reduce){.category-card,.tool-card{transition:none}}
+
+/* Rehber şablonu */
+.guide-header nav{display:flex;flex-wrap:wrap;gap:0 1rem}
+.guide-header{flex-wrap:wrap}
+.guide-header a,.related-guides a,.guide-footer a,.toc a{display:inline-flex;align-items:center;min-height:44px}
+.related-guides a{display:flex}
+.toc summary{cursor:pointer;min-height:44px;font-weight:800;align-content:center}
+.toc li{margin:0}
+.article-content thead th{background:#DCEBED}
+.article-content tbody th{font-weight:650}
+.guide-article h1{overflow-wrap:break-word}
+.toc a{color:var(--primary-hover)}

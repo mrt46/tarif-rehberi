@@ -214,3 +214,6 @@ Sıra: tasarım sistemi → rehber şablonu → ana sayfa → hesaplayıcı. Ayr
 - **Görev 2 (belge):** Hesaplayıcı bağımsız doğrulama: mevcut elektrik/DSL/para transferi hesaplayıcıları için en az 3'er senaryo, beklenen sonuç elle hesaplanmış sayı ile; sapma varsa listele. Kod değişmez.
 - **Görev 3 (belge):** İçerik tazeliği envanteri: yayındaki rehberlerde kaynak/tarih eksikleri ve güncelliğini yitirmiş iddia listesi (dosya:satır). Kod/içerik değişmez, düzeltme önerisi olarak yazılır.
 - **Kapı:** Her görev ayrı branch+PR, yalnız belge; uygulama/harcama kullanıcı onayı olmadan başlamaz.
+
+## Claude patchleri uygulandı (2026-12-31)
+P0 + tasarım sistemi + rehber şablonu patchleri Muse tarafından main'e işlendi, ekran görüntüsüyle doğrulandı.
