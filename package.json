@@ -1,0 +1,11 @@
+{
+  "name": "tarif-rehberi-site",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "test:mobile": "node --test tests/mobile-comparison-table.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.57.0"
+  }
+}

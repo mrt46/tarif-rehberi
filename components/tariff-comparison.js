@@ -97,14 +97,14 @@ class TariffComparison extends HTMLElement {
   render() {
     const style = document.createElement("style");
     style.textContent = `
-      :host{display:block;color:#142B3A;font:inherit}
+       :host{display:block;min-width:0;max-width:100%;color:#142B3A;font:inherit}
       *{box-sizing:border-box}
       .filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;margin:0 0 1rem}
       label{display:block;font-size:.88rem;font-weight:700;margin-bottom:.25rem}
       input,select{width:100%;min-height:44px;padding:.55rem .65rem;border:1px solid #9AABB4;border-radius:8px;background:#fff;color:#142B3A;font:inherit}
-      input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #9A5A00;outline-offset:2px}
+      input:focus-visible,select:focus-visible,a:focus-visible,.table-wrap:focus-visible{outline:3px solid #9A5A00;outline-offset:2px}
       .status{font-size:.9rem;color:#4B6472;margin:.5rem 0}
-      .table-wrap{overflow-x:auto;border:1px solid #DCE5E9;border-radius:10px;background:#fff}
+      .table-wrap{display:block;width:100%;min-width:0;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;border:1px solid #DCE5E9;border-radius:10px;background:#fff}
       table{border-collapse:collapse;width:100%;min-width:850px}
       th,td{padding:.7rem .75rem;border-bottom:1px solid #DCE5E9;text-align:left;vertical-align:top}
       th{background:#F1F5F6;font-size:.85rem;white-space:nowrap}
@@ -179,6 +179,9 @@ class TariffComparison extends HTMLElement {
     status.setAttribute("aria-live","polite");
     const tableWrap = document.createElement("div");
     tableWrap.className = "table-wrap";
+    tableWrap.setAttribute("role", "region");
+    tableWrap.setAttribute("aria-label", "Yatay kaydırılabilir tarife karşılaştırma tablosu");
+    tableWrap.tabIndex = 0;
     const table = document.createElement("table");
     const thead = document.createElement("thead");
     const header = document.createElement("tr");

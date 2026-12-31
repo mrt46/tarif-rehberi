@@ -1,0 +1,33 @@
+name: Site mobile table regression
+
+on:
+  pull_request:
+    paths:
+      - "components/tariff-comparison.js"
+      - "karsilastirma/**"
+      - "tests/**"
+      - "package.json"
+      - ".github/workflows/site-mobile-table.yml"
+  push:
+    branches: [main]
+    paths:
+      - "components/tariff-comparison.js"
+      - "karsilastirma/**"
+      - "tests/**"
+      - "package.json"
+      - ".github/workflows/site-mobile-table.yml"
+
+jobs:
+  mobile-table:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:mobile
