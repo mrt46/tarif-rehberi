@@ -65,6 +65,7 @@ class TariffComparison extends HTMLElement {
     if (item.affiliateUrl && !this.isHttps(item.affiliateUrl)) return false;
     if (item.affiliateUrl && item.sponsored !== true) return false;
     if (item.sponsored !== undefined && typeof item.sponsored !== "boolean") return false;
+    if (item.available !== undefined && item.available !== null && typeof item.available !== "boolean") return false;
     return true;
   }
 
