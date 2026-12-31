@@ -48,7 +48,7 @@ Kur girdisi sağlayıcının teklif ekranından aynı anda alınmalıdır. Fiyat
 - Sıfır tüketim + sıfır temel ücret = 0 € yıllık maliyet.
 - 2.000 kWh, 30 ct/kWh, 120 €/yıl temel ücret = 720 €/yıl.
 - 100 € aylık avans ile aynı örnek = 480 € tahmini Guthaben.
-- 2 Netflix FHD + 1 UHD + 1 Zoom grup 720p, %25 rezerv = 31.5 Mbit/s download; 2.25 Mbit/s upload.
+- 2 Netflix FHD + 1 UHD + 1 Zoom grup 720p, %25 rezerv = 34.5 Mbit/s download; 2.25 Mbit/s upload.
 - Transferde net gönderim negatif olursa satır reddedilmeli.
 - Aynı tutar/kuru daha yüksek toplam ücret alan sağlayıcı daha az alıcı tutarı göstermeli.
 - Transfer kuru veya ücretleri boşsa sonuç üretilmemeli.
