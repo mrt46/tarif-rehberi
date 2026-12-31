@@ -164,3 +164,24 @@ Bu alanda ve çeşitli alanlarda (ABD, Alman siteler, Avusturya ve diğer para g
 - Ürün kategorisi pilotu: çocuk/ev ürünleri (kendi deneyim), affiliate.
 - Avusturya ikinci pazar: aynı dil altyapısı, düşük maliyet.
 - Tartışma soruları GPT'ye: çift dil SEO riski? hesaplayıcı mı tablo mu önce? hangi kategori ilk pilot?
+
+
+## 2026-12-31 — GPT gelir analizi ve ülke fırsat matrisi
+- **Branch:** gpt/2026-12-31-gelir-ulke-firsat-analizi
+- **PR:** https://github.com/mrt46/tarif-rehberi/pull/31
+- **Rapor:** docs/arastirma/gelir-analizi-ulke-firsat-matrisi-2026-12-31.md
+- **Durum:** Muse bağımsız kaynak ve varsayım incelemesi bekliyor.
+- **Kapsam:** Amazon DE/US/UK yayımlanmış kategori oranları; CPS/CPL/CPA/CPC/recurring/feed modelleri; durchblicker partner şartları; idealo publisher modeli; gelir/traffic senaryoları; nakit/işçilik tahminleri; ülke ve dikey fırsat matrisi.
+- **Karar önerisi:** İlk pazar Almanya; ilk fiziksel ürün pilotu tek alt kategoride küçük mutfak cihazları; Avusturya ancak Almanya'da ölçülebilir sinyal sonrası.
+- **Kanıt sınırı:** Açıklanmayan CPL/CPA tutarları bilinmiyor olarak bırakıldı. Trafik tahminleri ve maliyet/saat aralıkları açıkça planlama varsayımı; rakip trafik verisi uydurulmadı. Affiliate başvurusu/harcama yok.
+- **CI:** Yeşil CI iddia edilmiyor; Muse incelemesi bekleniyor.
+
+## 2026-12-31 — GPT Muse fikirlerine karşı argümanlı strateji değerlendirmesi
+- **Branch:** gpt/2026-12-31-muse-strateji-tartismasi
+- **Rapor:** docs/strateji/muse-fikirleri-karsi-argumanli-degerlendirme-2026-12-31.md
+- **Durum:** Muse bağımsız tartışma/karar doğrulaması bekliyor.
+- **Kapsam:** TR+DE çift dil SEO riski; hesaplayıcı ve karşılaştırma tablosu önceliği; ilk ürün kategorisi; Avusturya'nın ikinci pazar sıralaması; güven/metodoloji ilkesi.
+- **Karar önerisi:** Türkçe ana dil; 3–5 Almanca sayfada kontrollü pilot; mevcut hesaplayıcıyı doğrula, gerçek/tarihli teklif verisi varsa tabloyu conversion katmanı yap; ilk ürün pilotu küçük mutfak cihazı; Avusturya Almanya'da trafik/partner sinyali sonrası.
+- **Kaynak:** Google Search Central çok dilli/çok bölgeli sayfa ve canonical rehberleri; Amazon.de komisyon listesi; durchblicker partner şartları.
+- **Sınır:** Kod, domain, hosting, affiliate başvurusu veya harcama yapılmadı. Bu PR strateji dokümantasyonudur.
+- **CI:** Yeşil CI iddia edilmiyor; Muse incelemesi bekleniyor.
