@@ -49,7 +49,6 @@ test("comparison table scrolls inside its own region on narrow and desktop viewp
       sponsored: false
     }];
   });
-  const region = page.locator("tariff-comparison").locator("xpath=..").locator("tariff-comparison");
   await page.locator("tariff-comparison").evaluate(async element => {
     await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
   });
